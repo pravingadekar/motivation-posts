@@ -13,7 +13,7 @@
 - **Banned in speech:** "Main samajhti hoon", "Ye video/reel us dost ko bhejo" (max once a week, and only if natural), quotes that could be on any page.
 - **Shot 2 = a twist** (a new way to see it), not sympathy. **Shot 3 = one tiny action doable today** (a message, a glass of water, "shabaash" to yourself).
 - She never claims real-life events of her own (she is fictional); stories are told as stories ("Ek ladki thi…").
-- Weekly mix: 2 × "Raat 2 baje wali baatein" (overthinking/loneliness, light humour), 2 × "Ek chhoti kahani" (mini story with a twist), 2 × "Ghar wali baat" (family, small gestures), 1 × "Aaj ki chhoti jeet" (self-kindness).
+- Weekly mix: changed 27 Nov 2026, see "Weekly mix" below (2 × Raat 2 baje, 2 × Aaj ki chhoti jeet, 3 × kahani/ghar).
 - Share push lives in the caption and the edit card, not in her mouth. Caption asks a one-word comment question.
 
 ## 7 ready scripts (3 shots, 12–15 words, *key* words starred, no numerals)
@@ -172,6 +172,24 @@ comment question for the caption is given as `comment`.
 - edit: hook `*दादी* की डायरी का आख़िरी पेज…` · hook_sub `उसमें क्या लिखा था? 👇` · steps [`आज किसी को हँसाओ` 😄 word `हँसाओ`] · cta [`जिसकी हँसी तुम्हें सबसे प्यारी है`, 💌] · cta_sub `उसे भेजो, और एक जोक भी` · cta_word `जोक`
 - caption line: Ghar ka sabse sasta aur sabse keemti kharcha: hansi 😄🤍 · comment: Ghar mein sabse zyada kaun hansata hai? 👇
 - YT title (vidIQ 75, beat 54): Dadi Ki Diary Mein Ghar Ka Hisaab... Aur Aakhri Line 📖 #shorts
+
+### 14. Aaj ki chhoti jeet — Sirf ek page
+- hook: `Aaj sirf ek page padha?` | hook_hi: `आज सिर्फ़ एक पेज पढ़ा?`
+- s1: Poori kitaab ka plan tha, aur aaj sirf ek *page* padha? Aur khud ko daant rahe ho?
+  - पूरी किताब का प्लान था, और आज सिर्फ़ एक *पेज* पढ़ा? और ख़ुद को डाँट रहे हो?
+- s2: Yaar, kal zero tha, aaj ek hai. Ise *haar* nahi, shuruaat kehte hain.
+  - यार, कल ज़ीरो था, आज एक है। इसे *हार* नहीं, शुरुआत कहते हैं।
+- s3: Us page ko *mod* do, nishaan laga do. Kal wahin se bas ek aur page.
+  - उस पेज को *मोड़* दो, निशान लगा दो। कल वहीं से बस एक और पेज।
+- edit: hook `आज सिर्फ़ एक *पेज* पढ़ा?` · hook_sub `तो ये सुनो 👇` · steps [`पेज मोड़ दो` 📖 word `मोड़`] · cta [`जो पढ़ाई में पीछे महसूस करता है`, 💌] · cta_sub `उसे भेजो, एक पेज भी जीत है` · cta_word `निशान`
+- caption line: Kal zero, aaj ek. Isse bada jump koi nahi 📖🤍 · comment: Aaj kitne page padhe? 👇
+- YT title (vidIQ 54, tie 54; kept because it mirrors the 996-view "Aaj Sirf Nahaye? Tum Jeet Gaye"): Aaj Sirf Ek Page Padha? 📖 Ye Haar Nahi, Shuruaat Hai #shorts
+
+## Weekly mix (changed 27 Nov 2026, user: "2x kar do")
+"Aaj ki chhoti jeet" ("Aaj sirf nahaye? Tum jeet gaye", 996 views in 2 days, 62x the channel pace) and "Raat 2 baje"
+(902) are the two strongest lanes. New 7-day mix: 2x Raat 2 baje wali baatein, 2x Aaj ki chhoti jeet, and the other
+3 split between Ek chhoti kahani and Ghar wali baat. Use the ready scripts in THIS order: 8, 12, 9, 10, 11, 14, 13
+(raat, jeet, kahani, ghar, raat, jeet, kahani). New scripts after that keep the same mix.
 
 ## Posting
 - Night topics (1, 2, 5, 8, 11) at 21:30–22:30 IST — that is when people are in that mood; the rest at the best evening time.
