@@ -109,6 +109,7 @@ comment question for the caption is given as `comment`.
   - आज चैट बंद करो, फ़ोन *उल्टा* रखो, और ख़ुद को एक अच्छा गाना सुनाओ।
 - edit: hook `वो *ऑनलाइन* है, पर रिप्लाई नहीं?` · hook_sub `ये सुनो, फिर सो जाओ 👇` · steps [`फ़ोन उल्टा रखो` 📵 word `उल्टा`] · cta [`जो रिप्लाई का इंतज़ार कर रहा है`, 💌] · cta_sub `उसे भेजो, आज वो चैन से सोएगा` · cta_word `गाना`
 - caption line: Unread message tumhari keemat ka certificate nahi hota 🤍 · comment: Aaj kaunsa gaana suna? 🎧👇
+- YT title (vidIQ 65, beat 59): Online Hai, Par Reply Nahi? 📱 Raat 2 Baje Ye Suno #shorts
 - post: 22:00
 
 ### 9. Ek chhoti kahani — Chai wale ka "kal de dena"
@@ -121,6 +122,7 @@ comment question for the caption is given as `comment`.
   - भरोसा छोटा लगता है, पर *याद* रह जाता है। आज किसी पर एक छोटा भरोसा करो।
 - edit: hook `*चाय* वाले ने पैसे नहीं लिए…` · hook_sub `आगे जो हुआ, सुनो 👇` · steps [] · cta [`जिसने कभी तुम पर भरोसा किया`, 💌] · cta_sub `उसे भेजो, उसे याद दिलाओ` · cta_word `भरोसा`
 - caption line: "Kal de dena" — do shabd jo kisi ko saalon yaad rehte hain ☕🤍 · comment: Tum par pehla bharosa kisne kiya? 👇
+- YT title (vidIQ 60, beat 56): Khulle Nahi The, Chai Wale Ne Paise Nahi Liye ☕ Phir Ek Saal Baad... #shorts
 
 ### 10. Ghar wali baat — Papa ka "pahunch gaye?"
 - hook: `Papa ka bas ek sawaal: pahunch gaye?` | hook_hi: `पापा का बस एक सवाल: पहुँच गए?`
@@ -132,6 +134,7 @@ comment question for the caption is given as `comment`.
   - आज उनके पूछने से पहले तुम *लिखो*, पहुँच गया पापा, आप सो जाओ।
 - edit: hook `पापा का बस एक *सवाल*: पहुँच गए?` · hook_sub `उसमें क्या छुपा है, सुनो 👇` · steps [`पूछने से पहले लिखो` 📱 word `लिखो`] · cta [`जो हॉस्टल या दूसरे शहर में है`, 💌] · cta_sub `उसे भेजो, आज वो पहले लिखेगा` · cta_word `सो`
 - caption line: "Pahunch gaye?" — Papa ki poori chitthi bas do shabd ki hoti hai 🤍 · comment: Papa ka sabse common message? 👇
+- YT title (vidIQ 69, beat 54): Papa Ka "Pahunch Gaye?" Asal Mein Kya Kehta Hai 🤍 #shorts
 
 ### 11. Raat 2 baje wali baatein — Type kiya, mitaya (humour)
 - hook: `Type kiya, mitaya, phir type kiya 😅` | hook_hi: `टाइप किया, मिटाया, फिर टाइप किया`
@@ -143,6 +146,7 @@ comment question for the caption is given as `comment`.
   - सच बोलो, वो बात कहना *ज़रूरी* है? तो सुबह सीधा भेज देना। अभी सो जाओ।
 - edit: hook `मैसेज *टाइप* किया, मिटाया, फिर टाइप? 😅` · hook_sub `तुम अकेले नहीं हो 👇` · steps [] · cta [`जो हर मैसेज दस बार लिखता है`, 😅] · cta_sub `टैग करो, वो अभी भी टाइप कर रहा है` · cta_word `सो`
 - caption line: Typing… typing… typing… aur phir kuch nahi 😅🌙 · comment: Sabse zyada baar kaunsa message mitaya? 👇
+- YT title (vidIQ 59, beat 55): Raat 2 Baje Message Type Kiya, Mitaya, Phir Type Kiya 😅 #shorts
 - post: 22:00
 
 ### 12. Aaj ki chhoti jeet — Pehli baar "na"
@@ -155,6 +159,7 @@ comment question for the caption is given as `comment`.
   - आज का ना तुम्हारी *जीत* है। एक गहरी साँस लो, और ख़ुद को थैंक यू बोलो।
 - edit: hook `आज किसी को *ना* बोला?` · hook_sub `तो ये ज़रूर सुनो 👇` · steps [`ख़ुद को थैंक यू बोलो` 🙏 word `थैंक`] · cta [`जो कभी ना नहीं बोल पाता`, 💌] · cta_sub `उसे भेजो, उसे हिम्मत चाहिए` · cta_word `साँस`
 - caption line: Har "haan" achhai nahi hoti. Kabhi "na" bhi self-respect hota hai 🤍 · comment: Aaj kisko na bola? 👇
+- YT title (vidIQ 55, beat 54): Har Baar Haan Bolna Achhai Nahi 🙅 Pehli Baar "Na" Bola? #shorts
 
 ### 13. Ek chhoti kahani — Dadi ki diary
 - hook: `Dadi ki diary ka aakhri page` | hook_hi: `दादी की डायरी का आख़िरी पेज`
@@ -166,6 +171,7 @@ comment question for the caption is given as `comment`.
   - आज घर में किसी को *हँसाओ*। एक पुराना जोक ही सही, ख़र्चा ज़ीरो।
 - edit: hook `*दादी* की डायरी का आख़िरी पेज…` · hook_sub `उसमें क्या लिखा था? 👇` · steps [`आज किसी को हँसाओ` 😄 word `हँसाओ`] · cta [`जिसकी हँसी तुम्हें सबसे प्यारी है`, 💌] · cta_sub `उसे भेजो, और एक जोक भी` · cta_word `जोक`
 - caption line: Ghar ka sabse sasta aur sabse keemti kharcha: hansi 😄🤍 · comment: Ghar mein sabse zyada kaun hansata hai? 👇
+- YT title (vidIQ 75, beat 54): Dadi Ki Diary Mein Ghar Ka Hisaab... Aur Aakhri Line 📖 #shorts
 
 ## Posting
 - Night topics (1, 2, 5, 8, 11) at 21:30–22:30 IST — that is when people are in that mood; the rest at the best evening time.

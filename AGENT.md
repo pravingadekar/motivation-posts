@@ -25,7 +25,10 @@ Work autonomously; nobody will reply. Only touch this repository.
   "Result mein naam nahi aaya" (388), "300 contacts, raat 2 baje" (249), "Ek seat ne exam bacha liya" (210).
   Generic advice lines lost: "Chup-chap mehnat karo" 23, "Dusron se tulna band karo" 21. Never open on a generic
   quote or advice line; open on a time, object or moment the viewer is living (raat 2 baje, missed call, result list).
-- Write 3-5 title options per Short and keep the one that reads like a scene, not advice.
+- Write 3-5 title options per Short and keep the one that reads like a scene, not advice. If a script in
+  apnapan_scripts.md has a "YT title" line (vidIQ-scored), use it as is. vidIQ scores (27 Nov) were highest for
+  scene + open loop titles that leave the payoff unsaid: "...Aur Aakhri Line" 75, "...Asal Mein Kya Kehta Hai" 69,
+  vs plain statements 54. The payoff must still be in the video (no false claims).
 - Subscriber gap: ~0.5% of viewers subscribe. Every Short ends with the SAME channel sign-off in the `follow` pill
   (step 6b) so viewers learn the name. Plain ask only: never a reward or freebie for subscribing.
 - Long-form: never split a story into Part 1/2/3 again (the 5-part "दो दोस्त" got 42 → 14 → 12 → 17 → 5 views).
