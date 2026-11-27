@@ -95,6 +95,78 @@
 - edit: hook `आज बस *नहाया*? तुम जीत गए` · hook_sub `ये सुनो 👇` · steps [`ख़ुद को शाबाश बोलो` 👏 word `शाबाश`] · cta [`जिसका आज मुश्किल दिन था`, 💌] · cta_sub `उसे भेजो, उसे शाबाश चाहिए` · cta_word `ज़ोर` · follow `कमेंट करो: आज की छोटी जीत? 👇`
 - caption line: Har din mountain climb nahi hota. Kabhi bistar theek karna bhi jeet hai 🤍
 
+## Scripts 8–13 (written 27 Nov 2026 after the vidIQ audit; use in order from 29 Nov, mark each "(used YYYY-MM-DD)")
+Every one opens on a scene. `follow` is the fixed sign-off "Subscribe करो 🔔 रोज़ एक सच्ची बात" (AGENT.md 6b); the
+comment question for the caption is given as `comment`.
+
+### 8. Raat 2 baje wali baatein — Online hai, reply nahi
+- hook: `Online hai, par reply nahi?` | hook_hi: `ऑनलाइन है, पर रिप्लाई नहीं?`
+- s1: Raat ke do baje, wo *online* dikh raha hai, aur tumhara message abhi tak unread.
+  - रात के दो बजे, वो *ऑनलाइन* दिख रहा है, और तुम्हारा मैसेज अभी तक अनरीड।
+- s2: Yaar, uska reply tumhari *keemat* nahi batata. Shayad wo khud kisi uljhan mein hai.
+  - यार, उसका रिप्लाई तुम्हारी *क़ीमत* नहीं बताता। शायद वो ख़ुद किसी उलझन में है।
+- s3: Aaj chat band karo, phone *ulta* rakho, aur khud ko ek achha gaana sunao.
+  - आज चैट बंद करो, फ़ोन *उल्टा* रखो, और ख़ुद को एक अच्छा गाना सुनाओ।
+- edit: hook `वो *ऑनलाइन* है, पर रिप्लाई नहीं?` · hook_sub `ये सुनो, फिर सो जाओ 👇` · steps [`फ़ोन उल्टा रखो` 📵 word `उल्टा`] · cta [`जो रिप्लाई का इंतज़ार कर रहा है`, 💌] · cta_sub `उसे भेजो, आज वो चैन से सोएगा` · cta_word `गाना`
+- caption line: Unread message tumhari keemat ka certificate nahi hota 🤍 · comment: Aaj kaunsa gaana suna? 🎧👇
+- post: 22:00
+
+### 9. Ek chhoti kahani — Chai wale ka "kal de dena"
+- hook: `Chai wale ne paise nahi liye` | hook_hi: `चाय वाले ने पैसे नहीं लिए`
+- s1: Ek ladke ke paas khulle nahi the, *chai* wale ne muskura kar kaha, kal de dena.
+  - एक लड़के के पास खुल्ले नहीं थे, *चाय* वाले ने मुस्कुरा कर कहा, कल दे देना।
+- s2: Saal baad wo *naukri* lekar lauta, aur pehli chai ke sau rupaye de gaya.
+  - साल बाद वो *नौकरी* लेकर लौटा, और पहली चाय के सौ रुपये दे गया।
+- s3: Bharosa chhota lagta hai, par *yaad* reh jaata hai. Aaj kisi par ek chhota bharosa karo.
+  - भरोसा छोटा लगता है, पर *याद* रह जाता है। आज किसी पर एक छोटा भरोसा करो।
+- edit: hook `*चाय* वाले ने पैसे नहीं लिए…` · hook_sub `आगे जो हुआ, सुनो 👇` · steps [] · cta [`जिसने कभी तुम पर भरोसा किया`, 💌] · cta_sub `उसे भेजो, उसे याद दिलाओ` · cta_word `भरोसा`
+- caption line: "Kal de dena" — do shabd jo kisi ko saalon yaad rehte hain ☕🤍 · comment: Tum par pehla bharosa kisne kiya? 👇
+
+### 10. Ghar wali baat — Papa ka "pahunch gaye?"
+- hook: `Papa ka bas ek sawaal: pahunch gaye?` | hook_hi: `पापा का बस एक सवाल: पहुँच गए?`
+- s1: Papa ka message hamesha *chhota* hota hai, bas itna, pahunch gaye? Khaana khaya?
+  - पापा का मैसेज हमेशा *छोटा* होता है, बस इतना, पहुँच गए? खाना खाया?
+- s2: Lambi baat nahi karte, par us chhote *sawaal* mein poori raat ki fikr hoti hai.
+  - लंबी बात नहीं करते, पर उस छोटे *सवाल* में पूरी रात की फ़िक्र होती है।
+- s3: Aaj unke poochne se pehle tum *likho*, pahunch gaya Papa, aap so jao.
+  - आज उनके पूछने से पहले तुम *लिखो*, पहुँच गया पापा, आप सो जाओ।
+- edit: hook `पापा का बस एक *सवाल*: पहुँच गए?` · hook_sub `उसमें क्या छुपा है, सुनो 👇` · steps [`पूछने से पहले लिखो` 📱 word `लिखो`] · cta [`जो हॉस्टल या दूसरे शहर में है`, 💌] · cta_sub `उसे भेजो, आज वो पहले लिखेगा` · cta_word `सो`
+- caption line: "Pahunch gaye?" — Papa ki poori chitthi bas do shabd ki hoti hai 🤍 · comment: Papa ka sabse common message? 👇
+
+### 11. Raat 2 baje wali baatein — Type kiya, mitaya (humour)
+- hook: `Type kiya, mitaya, phir type kiya 😅` | hook_hi: `टाइप किया, मिटाया, फिर टाइप किया`
+- s1: Raat do baje ek *message* type kiya, mitaya, phir type kiya, phir mitaya.
+  - रात दो बजे एक *मैसेज* टाइप किया, मिटाया, फिर टाइप किया, फिर मिटाया।
+- s2: Ek hi bhejne mein itni *meeting* toh office mein bhi nahi hoti, yaar.
+  - एक हाय भेजने में इतनी *मीटिंग* तो ऑफ़िस में भी नहीं होती, यार।
+- s3: Sach bolo, wo baat kehna *zaroori* hai? Toh subah sidha bhej dena. Abhi so jao.
+  - सच बोलो, वो बात कहना *ज़रूरी* है? तो सुबह सीधा भेज देना। अभी सो जाओ।
+- edit: hook `मैसेज *टाइप* किया, मिटाया, फिर टाइप? 😅` · hook_sub `तुम अकेले नहीं हो 👇` · steps [] · cta [`जो हर मैसेज दस बार लिखता है`, 😅] · cta_sub `टैग करो, वो अभी भी टाइप कर रहा है` · cta_word `सो`
+- caption line: Typing… typing… typing… aur phir kuch nahi 😅🌙 · comment: Sabse zyada baar kaunsa message mitaya? 👇
+- post: 22:00
+
+### 12. Aaj ki chhoti jeet — Pehli baar "na"
+- hook: `Aaj kisi ko na bola?` | hook_hi: `आज किसी को ना बोला?`
+- s1: Aaj pehli baar kisi ko *na* bola, aur phir din bhar guilt mein ghoomte rahe?
+  - आज पहली बार किसी को *ना* बोला, और फिर दिन भर गिल्ट में घूमते रहे?
+- s2: Suno, har baar haan bolna *achhai* nahi hai. Kabhi kabhi wo khud se chori hai.
+  - सुनो, हर बार हाँ बोलना *अच्छाई* नहीं है। कभी-कभी वो ख़ुद से चोरी है।
+- s3: Aaj ka na tumhari *jeet* hai. Ek gehri saans lo, aur khud ko thank you bolo.
+  - आज का ना तुम्हारी *जीत* है। एक गहरी साँस लो, और ख़ुद को थैंक यू बोलो।
+- edit: hook `आज किसी को *ना* बोला?` · hook_sub `तो ये ज़रूर सुनो 👇` · steps [`ख़ुद को थैंक यू बोलो` 🙏 word `थैंक`] · cta [`जो कभी ना नहीं बोल पाता`, 💌] · cta_sub `उसे भेजो, उसे हिम्मत चाहिए` · cta_word `साँस`
+- caption line: Har "haan" achhai nahi hoti. Kabhi "na" bhi self-respect hota hai 🤍 · comment: Aaj kisko na bola? 👇
+
+### 13. Ek chhoti kahani — Dadi ki diary
+- hook: `Dadi ki diary ka aakhri page` | hook_hi: `दादी की डायरी का आख़िरी पेज`
+- s1: Ek ladke ko *dadi* ki purani diary mili, har page par ghar ka hisaab likha tha.
+  - एक लड़के को *दादी* की पुरानी डायरी मिली, हर पेज पर घर का हिसाब लिखा था।
+- s2: Aakhri *page* par bas ek line thi, bachchon ki hansi, ye kharcha sabse sasta tha.
+  - आख़िरी *पेज* पर बस एक लाइन थी, बच्चों की हँसी, ये ख़र्चा सबसे सस्ता था।
+- s3: Aaj ghar mein kisi ko *hansao*. Ek purana joke hi sahi, kharcha zero.
+  - आज घर में किसी को *हँसाओ*। एक पुराना जोक ही सही, ख़र्चा ज़ीरो।
+- edit: hook `*दादी* की डायरी का आख़िरी पेज…` · hook_sub `उसमें क्या लिखा था? 👇` · steps [`आज किसी को हँसाओ` 😄 word `हँसाओ`] · cta [`जिसकी हँसी तुम्हें सबसे प्यारी है`, 💌] · cta_sub `उसे भेजो, और एक जोक भी` · cta_word `जोक`
+- caption line: Ghar ka sabse sasta aur sabse keemti kharcha: hansi 😄🤍 · comment: Ghar mein sabse zyada kaun hansata hai? 👇
+
 ## Posting
-- Night topics (1, 2, 5) at 21:30–22:30 IST — that is when people are in that mood; the rest at the best evening time.
+- Night topics (1, 2, 5, 8, 11) at 21:30–22:30 IST — that is when people are in that mood; the rest at the best evening time.
 - Every caption: the line above + "AI generated video | Motivational guru" + hashtags (unchanged rule).

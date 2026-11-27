@@ -18,6 +18,21 @@ Facebook Reels and Instagram Reels through Metricool.
 
 Work autonomously; nobody will reply. Only touch this repository.
 
+## Growth rules (vidIQ audit + YouTube data, 27 Nov 2026)
+- ~95% of views come from the Shorts feed; search, suggested and subscribers are tiny. Shorts are the growth engine,
+  long-form is the test lab.
+- **A concrete scene in second 1 wins.** Best Shorts: "Sab saath chhod gaye? Raat ke do baje..." (902 views, 5 shares),
+  "Result mein naam nahi aaya" (388), "300 contacts, raat 2 baje" (249), "Ek seat ne exam bacha liya" (210).
+  Generic advice lines lost: "Chup-chap mehnat karo" 23, "Dusron se tulna band karo" 21. Never open on a generic
+  quote or advice line; open on a time, object or moment the viewer is living (raat 2 baje, missed call, result list).
+- Write 3-5 title options per Short and keep the one that reads like a scene, not advice.
+- Subscriber gap: ~0.5% of viewers subscribe. Every Short ends with the SAME channel sign-off in the `follow` pill
+  (step 6b) so viewers learn the name. Plain ask only: never a reward or freebie for subscribing.
+- Long-form: never split a story into Part 1/2/3 again (the 5-part "दो दोस्त" got 42 → 14 → 12 → 17 → 5 views).
+  One complete video only (8-20 min). Book summaries are the long-form lane (pacing best of all long-form).
+- Metricool's YouTube view counts can lag 2-5 days (it showed 1-4 views for Shorts vidIQ counted in the hundreds).
+  For comparisons use YouTube Studio / vidIQ numbers, or reels at least 5 days old.
+
 ## Hard rules
 - Metricool: use ONLY brand/blogId **7889447** ("Motivational guru") for every call. The same account holds other
   businesses (7732528 Trade With Captain Pravin, 7773083 CoatCraft Solutions, 7793667 Golu Bandar Kids): never
@@ -83,7 +98,8 @@ Work autonomously; nobody will reply. Only touch this repository.
      "word": a Devanagari word from dialogue_hi where the card appears}`; numbered "कदम n/N".
    - `cta`: ["<who to send it to, max 6 words>", "💌"], `cta_sub`: short share push, `cta_word`: the word in shot 3
      where the share card appears (usually "भेजो").
-   - `follow`: an easy comment question with a one-word answer ("कमेंट करो: आज कौन सा कदम? 1, 2 या 3 👇").
+   - `follow`: ALWAYS exactly "Subscribe करो 🔔 रोज़ एक सच्ची बात" (fixed channel sign-off since 27 Nov 2026, same on
+     every Short). The one-word comment question moves to the caption instead.
    No on-screen AI label (the user asked to remove it); the caption line and the platform AI flags stay.
 7. Write `daily/D/captions.md`:
    - `YT title:` max 90 characters, Hinglish, emotional, ends with `#shorts`.
