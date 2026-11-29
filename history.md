@@ -20,3 +20,9 @@
 2026-11-26 | #17 (kadwa sach test P1, paisa, Flow dishghule, tightened 14.2 s edit) (kadwa sach test) | Jab paise nahi the | 18:00
 2026-11-26 | book summary #1 (long-form, Anand v4 voice, captions, bg animation) | Don't Believe Everything You Think: रात को दिमाग चलता रहता है? | 20:00 YT+FB
 2026-11-27 | #18 (kadwa sach test R1, rishtedaar, Flow dishghule, tightened 12.8 s edit) (kadwa sach test) | Shaadi mein sab aayenge | 17:00
+2026-11-28 | MISSED (no run / reel). Kadwa sach M2 (maa ka phone) still pending.
+2026-11-29 | NOT MADE: Claude in Chrome not connected at the 29 Nov run (~19:50 IST), no Flow clips. M2 moves to next run, then apnapan script 8.
+views: 2026-11-25 #16 Aaj ki chhoti jeet "Aaj sirf nahaya" YT 693 (best YT, 4 days old) | IG best 2026-11-26 #17 kadwa sach P1 paisa 960 views, skip 38.3%
+views: 2026-11-22 #13 Ghar wali baat "Mummy ka call kaata" YT 54 (worst YT) | IG worst 2026-11-24 #15 result list 36 views, skip 75.8%
+test result (EARLY, 29 Nov, only 2 of 3 test reels made, M2 missing): IG: P1 960 views / skip 38.3%, R1 162 / skip 64.2% vs last 3 apnapan (23-25 Nov) 136 / 36 / 107, skip 63.7 / 75.8 / 66.7. YT: test reels (26, 27 Nov) not in Metricool yet (lag); apnapan 213 / 393 / 693 views, avg view 5-7 s. Early read: kadwa sach P1 is the best IG reel so far, R1 about apnapan level; YT unknown. User decides.
+vidiq week (29 Nov, 5 credits): breakouts this week are 6-17 s Shorts with one sad/bitter line + 🥀 (e.g. "he'll never understand this"), 3-5x to 1000x on small channels; most use film songs (not allowed for us). Our own take: (1) keep kadwa sach reels under 15 s, one bitter line per shot, 🥀 in title; (2) POV line about a person who "kabhi nahi samjhega" (rishta/maa-baap); (3) 6-10 s exam/study one-liner for students.
