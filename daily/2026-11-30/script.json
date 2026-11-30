@@ -1,0 +1,32 @@
+{
+ "date": "2026-11-30",
+ "topic": "19. (kadwa sach test M2, Maa / ghar) Maa ka phone",
+ "hook": "Ek din maa ka phone bhi nahi aayega",
+ "emotion": "slow, heavy, calm voice, a little hurt, like saying a bitter truth to a friend, small pause before the last line",
+ "caption_line": "Maa ka 'khana khaya?' wala phone, aaj utha lena 🥀",
+ "shots": [
+  {
+   "dialogue": "Ek din maa ka *phone* bhi nahi aayega,",
+   "dialogue_hi": "एक दिन माँ का *फ़ोन* भी नहीं आएगा,"
+  },
+  {
+   "dialogue": "Beta, *khana khaya*? poochne wala koi nahi hoga.",
+   "dialogue_hi": "बेटा, *खाना खाया*? पूछने वाला कोई नहीं होगा।"
+  },
+  {
+   "dialogue": "Us din samajh aayega, wo sawaal kitna *keemti* tha.",
+   "dialogue_hi": "उस दिन समझ आएगा, वो सवाल कितना *कीमती* था।"
+  }
+ ],
+ "caption_lang": "hi",
+ "hook_hi": "एक दिन माँ का फ़ोन भी नहीं आएगा",
+ "edit": {
+  "hook": "एक दिन *माँ* का फ़ोन...",
+  "hook_sub": "आख़िरी लाइन सुनना 👇",
+  "steps": [],
+  "cta": ["जो माँ से दूर रहता है", "💌"],
+  "cta_sub": "उसे भेजो, आज माँ का फ़ोन उठाए",
+  "cta_word": "कीमती",
+  "follow": "Subscribe करो 🔔 रोज़ एक सच्ची बात"
+ }
+}
