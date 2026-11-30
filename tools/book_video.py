@@ -139,10 +139,12 @@ def cover_png(painter, s, path):
     if os.path.exists(real):
         face = f"<img src='file:///{os.path.abspath(real).replace(os.sep, '/')}' style='width:100%;height:100%;object-fit:cover'>"
     else:
-        t = s["book_en"].split()
-        title = "<br>".join(html.escape(x) for x in t)
+        # optional "cover_lines": [["THE TOP FIVE", 40], ["REGRETS", 74], ...] for long titles
+        lines = s.get("cover_lines") or [[x, 60] for x in s["book_en"].split()]
+        title = "".join(f"<div style='font-size:{px}px;line-height:1.08'>{html.escape(x)}</div>" for x, px in lines)
+        rule_top = max(232, 66 + int(sum(px for _, px in lines) * 1.08) + 16)
         face = (f"<div class='tag'>{html.escape(s.get('tagline_en', ''))}</div>"
-                f"<div class='title'>{title}</div><div class='rule'></div>"
+                f"<div class='title'>{title}</div><div class='rule' style='top:{rule_top}px'></div>"
                 f"<div class='art'>{COVER_SVG}</div><div class='auth'>{html.escape(s['author_en'])}</div>")
     css = f"""
 body{{width:{cw + 120}px;height:{ch + 120}px}}
