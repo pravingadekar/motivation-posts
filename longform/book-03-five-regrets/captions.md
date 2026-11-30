@@ -2,7 +2,7 @@
 
 ## YouTube (type: video, 19:19)
 **Title:**
-आख़िरी वक़्त में लोगों के 5 सबसे बड़े पछतावे | The Top Five Regrets of the Dying Book Summary in Hindi
+आख़िरी वक़्त के 5 सबसे बड़े पछतावे | The Top Five Regrets of the Dying Book Summary in Hindi
 
 **Thumbnail:** `thumbnail.jpg` (1280x720): "5 पछतावे / जो आख़िरी वक़्त में / सबको याद आते हैं"
 
