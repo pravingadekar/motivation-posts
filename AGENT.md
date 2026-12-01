@@ -29,6 +29,9 @@ Work autonomously; nobody will reply. Only touch this repository.
   apnapan_scripts.md has a "YT title" line (vidIQ-scored), use it as is. vidIQ scores (27 Nov) were highest for
   scene + open loop titles that leave the payoff unsaid: "...Aur Aakhri Line" 75, "...Asal Mein Kya Kehta Hai" 69,
   vs plain statements 54. The payoff must still be in the video (no false claims).
+- STYLE MIX (user, 1 Dec 2026, from YT data: kadwa sach Shorts ~1000 views vs apnapan avg 330, old generic 60):
+  5 days a week "kadwa sach" (kadwa_sach_scripts.md: Mon O, Tue C, Thu P/Z, Fri R, Sat M) and 2 days Meera apnapan
+  (Wed, Sun). Kadwa sach reels stay under 15 s. The scheduled task's SKILL.md has the exact day rules.
 - Subscriber gap: ~0.5% of viewers subscribe. Every Short ends with the SAME channel sign-off in the `follow` pill
   (step 6b) so viewers learn the name. Plain ask only: never a reward or freebie for subscribing.
 - Long-form: never split a story into Part 1/2/3 again (the 5-part "दो दोस्त" got 42 → 14 → 12 → 17 → 5 views).

@@ -12,6 +12,8 @@ Why: the user's benchmark (an AI-host podcast Short, 27 s, 23K views) and our ow
 - Original lines only. No hate/shaming of any group, no religion/politics, no money promises.
 
 ## Weekly rotation (covers every audience)
+
+Since 1 Dec 2026 (user approved 5 + 2): kadwa sach runs Mon, Tue, Thu, Fri, Sat with the lanes below; Wed and Sun are Meera apnapan days, so lanes D, B and G are used only when a weekday lane runs out or for a special day.
 | Day | Audience | Lane |
 |---|---|---|
 | Mon | Office / naukri wale | O |
