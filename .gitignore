@@ -7,3 +7,16 @@ checkpoints/
 *.pth
 *.pth.tar
 daily/*/hf/
+# work-in-progress files (stay on disk, just hidden from git status)
+daily/*/clips_orig/
+daily/*/hf.log
+daily/*/reel_basic.mp4
+longform/**/tmp/
+longform/**/voice/
+longform/**/voice_samples/
+longform/**/check_end/
+*.log
+longform/**/build_log.txt
+longform/**/voice_log.txt
+daily/test-*/
+daily/_preview/

@@ -99,7 +99,7 @@
 Every one opens on a scene. `follow` is the fixed sign-off "Subscribe करो 🔔 रोज़ एक सच्ची बात" (AGENT.md 6b); the
 comment question for the caption is given as `comment`.
 
-### 8. Raat 2 baje wali baatein — Online hai, reply nahi
+### 8. Raat 2 baje wali baatein — Online hai, reply nahi (used 2026-12-01)
 - hook: `Online hai, par reply nahi?` | hook_hi: `ऑनलाइन है, पर रिप्लाई नहीं?`
 - s1: Raat ke do baje, wo *online* dikh raha hai, aur tumhara message abhi tak unread.
   - रात के दो बजे, वो *ऑनलाइन* दिख रहा है, और तुम्हारा मैसेज अभी तक अनरीड।

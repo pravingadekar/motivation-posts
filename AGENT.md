@@ -104,6 +104,7 @@ Work autonomously; nobody will reply. Only touch this repository.
      "word": a Devanagari word from dialogue_hi where the card appears}`; numbered "कदम n/N".
    - `cta`: ["<who to send it to, max 6 words>", "💌"], `cta_sub`: short share push, `cta_word`: the word in shot 3
      where the share card appears (usually "भेजो").
+   - `look`: "a", "b" or "c" (accent colours only, same layout); rotate a -> b -> c, never the same as yesterday (policy: same layout never 3 uploads in a row).
    - `follow`: ALWAYS exactly "Subscribe करो 🔔 रोज़ एक सच्ची बात" (fixed channel sign-off since 27 Nov 2026, same on
      every Short). The one-word comment question moves to the caption instead.
    No on-screen AI label (the user asked to remove it); the caption line and the platform AI flags stay.

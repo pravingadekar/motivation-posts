@@ -29,6 +29,12 @@ import sfx as cr  # noqa: E402  (decode, pop, whoosh, ding)
 
 W, H, SR = 1080, 1920, 44100
 ACC, KEY, HL = "#fde047", "#34d399", "#f472b6"
+# "look" rotation inside the same E1 edit (policy: same layout never 3 uploads in a row).
+# Same layout, fonts and positions; only the accent colours change. script.json edit "look": "a" | "b" | "c".
+LOOKS = {"a": ("#fde047", "#34d399", "#f472b6", "#a7f3d0"),   # yellow key words (original)
+         "b": ("#7dd3fc", "#fde047", "#f472b6", "#fde68a"),   # sky blue key words
+         "c": ("#f9a8d4", "#7dd3fc", "#fb7185", "#a7f3d0")}   # pink key words
+SUBC = LOOKS["a"][3]
 
 
 def esc(s):
@@ -72,8 +78,9 @@ def words_for(day, proj, s, starts):
     return out
 
 
-def bed_audio(path, day, starts, total, cuts, pops, chimes):
-    """Music (ducked under the clips' speech) + sound effects, as one track under the clips' own audio."""
+def bed_audio(path, day, starts, total, cuts, pops, chimes, extra=(), dips=()):
+    """Music (ducked under the clips' speech) + sound effects, as one track under the clips' own audio.
+    extra: [(sound array, time, gain)] more effects; dips: [(t0, t1)] where the music drops almost to silence."""
     n = int(total * SR)
     speech = np.zeros(n, np.float32)
     for i, st in enumerate(starts):
@@ -94,6 +101,8 @@ def bed_audio(path, day, starts, total, cuts, pops, chimes):
         add(cr.pop(0.08, 1100), t, 0.7)
     for t in chimes:
         add(cr.ding(), t, 0.8)
+    for sound, at, g in extra:
+        add(sound, at, g)
     mw = path + ".m.wav"
     subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "soft_music.py"), mw,
                     str(math.ceil(total) + 1)], check=True)
@@ -103,6 +112,13 @@ def bed_audio(path, day, starts, total, cuts, pops, chimes):
     music *= 0.13 / max(np.abs(music).max(), 1e-6)
     env = np.convolve((np.abs(speech) > 0.03).astype(np.float32), np.ones(int(0.3 * SR)) / int(0.3 * SR), "same")
     music *= 1 - 0.6 * np.clip(env * 3, 0, 1)
+    if dips:
+        gate = np.ones(n, np.float32)
+        for d0, d1 in dips:
+            gate[max(int(d0 * SR), 0):max(int(d1 * SR), 0)] = 0.12
+        k = int(0.15 * SR)   # moving average via cumsum (fast), so the dip fades in/out over 0.15 s
+        c = np.concatenate([[0], np.cumsum(np.pad(gate, (k // 2, k - k // 2), mode="edge"))])
+        music *= ((c[k:] - c[:-k]) / k)[:n]
     fade = np.minimum(1, np.minimum(np.arange(n) / SR / 0.5, (n - np.arange(n)) / SR / 1.0))
     m = music * fade + sfx * 0.5
     m /= max(1.0, np.abs(m).max() / 0.9)
@@ -116,6 +132,9 @@ def bed_audio(path, day, starts, total, cuts, pops, chimes):
 def build(day, proj, extras_path=None):
     s = json.load(open(os.path.join(day, "script.json"), encoding="utf-8"))
     ex = json.load(open(extras_path, encoding="utf-8")) if extras_path else s.get("edit", {})
+    global ACC, KEY, HL, SUBC
+    ACC, KEY, HL, SUBC = LOOKS.get(str(ex.get("look", "a")).lower(), LOOKS["a"])
+    print("look", ex.get("look", "a"))
     os.makedirs(os.path.join(proj, "assets"), exist_ok=True)
     lens, starts, t = [], [], 0.0
     for i in range(len(s["shots"])):
@@ -153,16 +172,132 @@ def build(day, proj, extras_path=None):
                     os.path.join(day, "clips", f"shot{len(starts)}.mp4"), "-frames:v", "1", "-q:v", "2", still], check=True)
     vids += (f'<img id="vlast" class="clip vid" src="assets/last.jpg" data-start="{vid_end - 0.04:.3f}" '
              f'data-duration="{total - vid_end + 0.04:.3f}" data-track-index="4">')
-    # punch-ins: each *key* word steps the camera in; every cut resets with a settle
-    for i, st in enumerate(starts):
-        js.append(f'tl.fromTo("#cam",{{scale:{1.1 if i else 1.0}}},{{scale:1.0,duration:0.4,ease:"expo.out"}},{T(st)});')
-    for w, t0, t1 in flat:
-        if "*" in w:
-            js.append(f'tl.to("#cam",{{scale:1.09,duration:0.18,ease:"power3.out"}},{T(t0)});')
-            js.append(f'tl.to("#cam",{{scale:1.0,duration:0.5,ease:"power2.inOut"}},{T(t1 + 0.35)});')
-    for c in cuts:
-        js.append(f'tl.fromTo("#flash",{{opacity:0}},{{opacity:0.55,duration:0.05}},{T(c - 0.03)});')
-        js.append(f'tl.to("#flash",{{opacity:0,duration:0.25,ease:"power2.out"}},{T(c + 0.03)});')
+    pro = bool(ex.get("pro"))   # "pro" edit (test, 1 Dec 2026): framing per shot, grade, b-roll cards, sound design
+    if pro:
+        # each shot gets its own framing (wide / tight / medium, like a second camera) and a slow push-in;
+        # *key* words punch in on an inner wrapper; cuts land with a short zoom-blur whip instead of a white flash
+        frame = [1.0, 1.16, 1.05]
+        for i, st in enumerate(starts):
+            b = frame[i % len(frame)]
+            end = starts[i + 1] if i + 1 < len(starts) else total
+            js.append(f'tl.fromTo("#cam",{{scale:{b}}},{{scale:{b + 0.05:.3f},duration:{T(end - st)},ease:"none",'
+                      f'immediateRender:{"true" if i == 0 else "false"}}},{T(st)});')
+        for c in cuts:
+            js.append(f'tl.fromTo("#cam2",{{scale:1.07,filter:"blur(6px)"}},{{scale:1,filter:"blur(0px)",duration:0.3,'
+                      f'ease:"expo.out",immediateRender:false}},{T(c)});')
+        for w, t0, t1 in flat:
+            if "*" in w:
+                js.append(f'tl.to("#cam2",{{scale:1.07,duration:0.2,ease:"power3.out",overwrite:"auto"}},{T(t0)});')
+                js.append(f'tl.to("#cam2",{{scale:1.0,duration:0.6,ease:"power2.inOut"}},{T(t1 + 0.3)});')
+    else:
+        # punch-ins: each *key* word steps the camera in; every cut resets with a settle
+        for i, st in enumerate(starts):
+            js.append(f'tl.fromTo("#cam",{{scale:{1.1 if i else 1.0}}},{{scale:1.0,duration:0.4,ease:"expo.out"}},{T(st)});')
+        for w, t0, t1 in flat:
+            if "*" in w:
+                js.append(f'tl.to("#cam",{{scale:1.09,duration:0.18,ease:"power3.out"}},{T(t0)});')
+                js.append(f'tl.to("#cam",{{scale:1.0,duration:0.5,ease:"power2.inOut"}},{T(t1 + 0.35)});')
+        for c in cuts:
+            js.append(f'tl.fromTo("#flash",{{opacity:0}},{{opacity:0.55,duration:0.05}},{T(c - 0.03)});')
+            js.append(f'tl.to("#flash",{{opacity:0,duration:0.25,ease:"power2.out"}},{T(c + 0.03)});')
+
+    # ---- pro: b-roll cards (the host blurs behind a phone call / chat / text card that acts out the line)
+    #   "broll": [{"kind": "call", "name": "माँ ❤️", "word": "फ़ोन", "alt_word": "नहीं", "alt": "मिस्ड कॉल", "end_word": "आएगा"},
+    #             {"kind": "chat", "name": "माँ", "msg": "बेटा, खाना खाया? 🍲", "word": "बेटा", "alt_word": "कोई",
+    #              "alt": "कोई मैसेज नहीं…", "end_word": "होगा"},
+    #             {"kind": "card", "emoji": "⏳", "text": "...", "word": "...", "end_word": "..."}]
+    #   Cards sit between the hook band and the captions (560-1400 px), so nothing overlaps.
+    sfx_extra, dips, grade = [], [], "blur(0px) brightness(1) contrast(1.07) saturate(1.04)"
+    brl_html = []
+
+    def clean(w):
+        return w.replace("*", "").strip(",।?!.…")
+
+    def find(word, after=0.0, end=False):
+        hit = next(((a, b) for w, a, b in flat if a >= after - 0.01 and word and word in clean(w)), None)
+        return hit[1 if end else 0] if hit else None
+
+    for k, br in enumerate(ex.get("broll", []) if pro else []):
+        t_in = find(br.get("word", ""))
+        if t_in is None:
+            print(f"broll {k}: word {br.get('word')} not spoken, skipped")
+            continue
+        t_in = max(t_in - 0.08, 0.05)
+        t_out = find(br.get("end_word", ""), t_in, end=True) or t_in + 1.8
+        t_out = min(max(t_out + 0.12, t_in + 1.4), cta_t - 0.1)
+        t_alt = find(br.get("alt_word", ""), t_in + 0.2)
+        bid = f"br{k}"
+        kind = br.get("kind", "card")
+        if kind == "call":
+            brl_html.append(
+                f'<div id="{bid}" class="br phone"><div class="phtop">इनकमिंग कॉल…</div>'
+                f'<div class="phav"><div class="ring" id="{bid}r1"></div><div class="ring" id="{bid}r2"></div>'
+                f'<span>{esc(br.get("initial", br.get("name", "म")[0]))}</span></div>'
+                f'<div class="phname">{esc(br.get("name", "माँ"))}</div>'
+                f'<div class="phsub" id="{bid}s">मोबाइल</div>'
+                f'<div class="phmiss" id="{bid}m">📵 {esc(br.get("alt", "मिस्ड कॉल"))}</div>'
+                f'<div class="phbtn" id="{bid}b"><span class="pb red">✕</span><span class="pb green">📞</span></div></div>')
+            ring_end = t_alt or t_out
+            reps = max(int((ring_end - t_in) / 0.8) - 1, 0)
+            for r, off in ((1, 0.0), (2, 0.4)):
+                js.append(f'tl.fromTo("#{bid}r{r}",{{scale:1,opacity:0.7}},{{scale:1.8,opacity:0,duration:0.8,'
+                          f'repeat:{reps},ease:"power1.out",immediateRender:false}},{T(t_in + 0.2 + off)});')
+            js.append(f'tl.fromTo("#{bid}",{{rotation:-1.6}},{{rotation:1.6,duration:0.05,repeat:7,yoyo:true,'
+                      f'ease:"none",immediateRender:false}},{T(t_in + 0.25)});')
+            js.append(f'tl.set("#{bid}",{{rotation:0}},{T(t_in + 0.66)});')
+            sfx_extra += [(cr.buzz(), t_in + 0.2, 1.0), (cr.buzz(), t_in + 0.7, 1.0)]
+            if t_alt:
+                js.append(f'tl.to(["#{bid}b","#{bid}s"],{{opacity:0,duration:0.15}},{T(t_alt)});')
+                js.append(f'tl.fromTo("#{bid}m",{{opacity:0,scale:0.7}},{{opacity:1,scale:1,duration:0.3,'
+                          f'ease:"back.out(2)"}},{T(t_alt)});')
+                js.append(f'tl.to("#{bid} .phav",{{filter:"grayscale(1)",opacity:0.6,duration:0.3}},{T(t_alt)});')
+        elif kind == "chat":
+            brl_html.append(
+                f'<div id="{bid}" class="br chat"><div class="chhead"><span class="chav">'
+                f'{esc(br.get("initial", br.get("name", "म")[0]))}</span><div><div class="chname">{esc(br.get("name", "माँ"))}'
+                f'</div><div class="chst"><span id="{bid}s1">typing…</span><span id="{bid}s2">online</span>'
+                f'<span id="{bid}s3">last seen बहुत पहले</span></div></div></div>'
+                f'<div class="chbody"><div class="dots" id="{bid}d"><i></i><i></i><i></i></div>'
+                f'<div class="bub" id="{bid}b">{esc(br.get("msg", ""))}<span class="tm">9:41 PM</span></div>'
+                f'<div class="chalt" id="{bid}a">{esc(br.get("alt", ""))}</div></div></div>')
+            js.append(f'tl.fromTo("#{bid}d i",{{y:0}},{{y:-10,duration:0.15,yoyo:true,repeat:1,stagger:0.08,'
+                      f'immediateRender:false}},{T(t_in + 0.15)});')
+            js.append(f'tl.to("#{bid}d",{{opacity:0,duration:0.08}},{T(t_in + 0.42)});')
+            js.append(f'tl.fromTo("#{bid}b",{{opacity:0,scale:0.6,y:20}},{{opacity:1,scale:1,y:0,duration:0.35,'
+                      f'ease:"back.out(2)"}},{T(t_in + 0.45)});')
+            js.append(f'tl.set("#{bid}s1",{{opacity:0}},{T(t_in + 0.45)});')
+            js.append(f'tl.set("#{bid}s2",{{opacity:1}},{T(t_in + 0.45)});')
+            sfx_extra.append((cr.ting(), t_in + 0.45, 1.0))
+            if t_alt:
+                js.append(f'tl.to("#{bid}b",{{opacity:0.18,filter:"grayscale(1)",duration:0.35}},{T(t_alt)});')
+                js.append(f'tl.set("#{bid}s2",{{opacity:0}},{T(t_alt)});')
+                js.append(f'tl.set("#{bid}s3",{{opacity:1}},{T(t_alt)});')
+                js.append(f'tl.fromTo("#{bid}a",{{opacity:0,y:16}},{{opacity:1,y:0,duration:0.3}},{T(t_alt + 0.1)});')
+        else:
+            brl_html.append(f'<div id="{bid}" class="br tcard"><div class="tcemo">{esc(br.get("emoji", ""))}</div>'
+                            f'<div class="tctxt">{esc(br.get("text", ""))}</div></div>')
+            sfx_extra.append((cr.pop(0.08, 700), t_in + 0.05, 0.7))
+        js.append(f'tl.fromTo("#{bid}",{{opacity:0,y:70,scale:0.85}},{{opacity:1,y:0,scale:1,duration:0.4,'
+                  f'ease:"back.out(1.6)",immediateRender:false}},{T(t_in)});')
+        js.append(f'tl.to("#{bid}",{{opacity:0,y:-40,scale:0.95,duration:0.22,ease:"power2.in"}},{T(t_out - 0.22)});')
+        js.append(f'tl.to("#cam",{{filter:"blur(16px) brightness(0.5) contrast(1.07) saturate(1.04)",duration:0.3}},'
+                  f'{T(t_in)});')
+        js.append(f'tl.to("#cam",{{filter:"{grade}",duration:0.3}},{T(t_out - 0.25)});')
+        sfx_extra.append((cr.whoosh(0.4), t_in - 0.15, 0.5))
+
+    if pro:
+        # the last *key* word lands on a cinematic hit: music drops out, a riser leads in, a low boom on the word
+        keys = [a for w, a, b in flat if "*" in w and a >= starts[-1]]
+        if keys:
+            hit = keys[-1]
+            sfx_extra += [(cr.riser(0.9), hit - 0.9, 0.9), (cr.boom(), hit - 0.02, 1.0)]
+            dips.append((hit - 0.9, hit + 0.05))
+        # film grain jitter (12 fps, deterministic)
+        rnd = np.random.default_rng(7)
+        for f in range(int(total * 12)):
+            js.append(f'tl.set("#grain",{{x:{int(rnd.integers(-90, 0))},y:{int(rnd.integers(-90, 0))}}},{f / 12:.3f});')
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "color=c=gray:s=600x600,noise=alls=70:allf=u",
+                        "-frames:v", "1", os.path.join(proj, "assets", "grain.png")], check=True)
 
     # ---- top: progress bar + AI label
     el.append('<div id="prog"><div id="progfill"></div></div>')
@@ -258,7 +393,7 @@ def build(day, proj, extras_path=None):
               f'{T(vid_end - 0.6)});')
 
     bed_audio(os.path.join(proj, "assets", "bed.wav"), day, starts, total, cuts,
-              pops=[a - 0.05 for a in step_t], chimes=[cta_t])
+              pops=[a - 0.05 for a in step_t], chimes=[cta_t], extra=sfx_extra, dips=dips)
 
     css = f"""
 @font-face{{font-family:'HindiUI';src:local('Nirmala UI Bold'),local('NirmalaUI-Bold'),local('Nirmala UI');font-weight:700 900}}
@@ -266,6 +401,7 @@ def build(day, proj, extras_path=None):
 html,body{{width:{W}px;height:{H}px;overflow:hidden;background:#000}}
 #root{{position:relative;width:100%;height:100%;overflow:hidden;font-family:'Poppins','HindiUI',sans-serif}}
 #cam{{position:absolute;inset:0;transform-origin:540px 620px}}
+#cam2{{position:absolute;inset:0;transform-origin:540px 680px}}
 .vid{{position:absolute;left:0;top:0;width:{W}px;height:{H}px;object-fit:cover}}
 #shade{{position:absolute;left:0;right:0;bottom:0;height:900px;
  background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.45) 55%,rgba(0,0,0,.6) 100%)}}
@@ -279,7 +415,7 @@ html,body{{width:{W}px;height:{H}px;overflow:hidden;background:#000}}
  font-family:'HindiUI';font-weight:900;font-size:60px;line-height:1.3;color:#fff;box-shadow:0 16px 40px rgba(0,0,0,.35)}}
 .hkw{{display:inline-block;margin:0 4px}}
 .hkey{{color:{ACC}}}
-#hooksub{{font-size:40px;font-weight:800;color:#a7f3d0;margin-top:6px}}
+#hooksub{{font-size:40px;font-weight:800;color:{SUBC};margin-top:6px}}
 .step{{position:absolute;left:0;right:0;top:1300px;text-align:center;opacity:0}}
 .stnum{{display:inline-block;font-family:'HindiUI';font-weight:800;font-size:30px;color:#0f172a;background:{ACC};
  padding:4px 18px;border-radius:20px;margin-bottom:8px}}
@@ -299,6 +435,47 @@ html,body{{width:{W}px;height:{H}px;overflow:hidden;background:#000}}
 #follow{{position:absolute;left:0;right:0;top:1566px;margin:auto;width:max-content;padding:12px 34px;border-radius:40px;
  background:{ACC};color:#0f172a;font-family:'HindiUI';font-weight:900;font-size:44px;opacity:0}}
 """
+    pro_layers = '<div id="vig"></div><div id="grain"></div>' if pro else ""
+    if pro:
+        css += f"""
+#cam{{filter:{grade}}}
+#vig{{position:absolute;inset:0;background:radial-gradient(ellipse 75% 60% at 50% 42%,rgba(0,0,0,0) 55%,rgba(0,0,0,.38) 100%)}}
+#grain{{position:absolute;left:0;top:0;width:{W + 100}px;height:{H + 100}px;background:url(assets/grain.png);
+ opacity:.07;mix-blend-mode:overlay}}
+.br{{position:absolute;left:0;right:0;margin:auto;opacity:0;font-family:'Poppins','HindiUI',sans-serif}}
+.phone{{top:560px;width:560px;height:800px;border-radius:72px;border:12px solid #0b0b0f;
+ background:linear-gradient(180deg,#334155 0%,#0f172a 100%);box-shadow:0 30px 80px rgba(0,0,0,.55);text-align:center;color:#fff}}
+.phtop{{margin-top:70px;font:600 32px 'HindiUI';color:rgba(255,255,255,.7)}}
+.phav{{position:relative;width:190px;height:190px;margin:50px auto 0;border-radius:50%;background:#f9a8d4;
+ display:flex;align-items:center;justify-content:center;font:900 92px 'HindiUI';color:#831843}}
+.phav span{{position:relative}}
+.ring{{position:absolute;inset:0;border-radius:50%;border:6px solid rgba(249,168,212,.8)}}
+.phname{{margin-top:34px;font:900 70px 'HindiUI'}}
+.phsub{{font:600 32px 'HindiUI';color:rgba(255,255,255,.6)}}
+.phmiss{{margin-top:-40px;font:900 54px 'HindiUI';color:#f87171;opacity:0}}
+.phbtn{{position:absolute;left:0;right:0;bottom:80px;display:flex;justify-content:space-around}}
+.pb{{width:120px;height:120px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:58px;color:#fff}}
+.red{{background:#ef4444}}.green{{background:#22c55e}}
+.chat{{top:600px;width:820px;border-radius:44px;background:#f8fafc;box-shadow:0 30px 80px rgba(0,0,0,.5);overflow:hidden}}
+.chhead{{display:flex;align-items:center;gap:22px;padding:26px 34px;background:#1e293b;color:#fff}}
+.chav{{width:84px;height:84px;border-radius:50%;background:#f9a8d4;color:#831843;display:flex;align-items:center;
+ justify-content:center;font:900 44px 'HindiUI'}}
+.chname{{font:900 44px 'HindiUI'}}
+.chst{{display:grid;font:600 28px 'HindiUI';color:#a7f3d0}}
+.chst span{{grid-area:1/1}}
+.chst span+span{{opacity:0}}
+.chbody{{position:relative;min-height:330px;padding:40px 34px}}
+.dots{{display:inline-flex;gap:10px;padding:22px 28px;border-radius:30px;background:#e2e8f0}}
+.dots i{{width:16px;height:16px;border-radius:50%;background:#64748b;display:block}}
+.bub{{position:absolute;left:34px;top:40px;max-width:700px;padding:22px 30px 40px;border-radius:8px 34px 34px 34px;
+ background:#e2e8f0;font:800 52px 'HindiUI';color:#0f172a;opacity:0}}
+.tm{{position:absolute;right:20px;bottom:8px;font:600 22px 'Poppins';color:#64748b}}
+.chalt{{position:absolute;left:0;right:0;bottom:40px;text-align:center;font:800 40px 'HindiUI';color:#64748b;opacity:0}}
+.tcard{{top:640px;width:max-content;max-width:880px;padding:40px 60px;border-radius:40px;background:rgba(255,255,255,.96);
+ text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.45)}}
+.tcemo{{font-size:110px;line-height:1.1}}
+.tctxt{{font:900 64px 'HindiUI';color:#0f172a}}
+"""
     doc = f"""<!doctype html>
 <html lang="hi">
 <head>
@@ -309,10 +486,10 @@ html,body{{width:{W}px;height:{H}px;overflow:hidden;background:#000}}
 </head>
 <body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{total}" data-width="{W}" data-height="{H}">
-<div id="cam">{vids}</div>
+<div id="cam"><div id="cam2">{vids}</div></div>
 <div id="stage" class="clip" data-start="0" data-duration="{total}" data-track-index="5" style="position:absolute;inset:0">
-<div id="shade"></div><div id="flash"></div>
-{chr(10).join(el)}
+<div id="shade"></div><div id="flash"></div>{pro_layers}
+{chr(10).join(brl_html + el)}
 </div>
 <audio id="bed" class="clip" src="assets/bed.wav" data-start="0" data-duration="{total}" data-track-index="6" data-volume="1"></audio>
 </div>
