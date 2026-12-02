@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-02",
+ "topic": "21. (apnapan script 12, Aaj ki chhoti jeet) Pehli baar na",
+ "hook": "Aaj kisi ko na bola?",
+ "emotion": "soft, warm, casual voice like a voice note to a best friend, gentle smile in the voice, proud and reassuring, not dramatic",
+ "caption_line": "Har \"haan\" achhai nahi hoti. Kabhi \"na\" bhi self-respect hota hai 🤍",
+ "shots": [
+  {
+   "dialogue": "Aaj pehli baar kisi ko *na* bola, aur phir din bhar guilt mein ghoomte rahe?",
+   "dialogue_hi": "आज पहली बार किसी को *ना* बोला, और फिर दिन भर गिल्ट में घूमते रहे?"
+  },
+  {
+   "dialogue": "Suno, har baar haan bolna *achhai* nahi hai. Kabhi kabhi wo khud se chori hai.",
+   "dialogue_hi": "सुनो, हर बार हाँ बोलना *अच्छाई* नहीं है। कभी-कभी वो ख़ुद से चोरी है।"
+  },
+  {
+   "dialogue": "Aaj ka na tumhari *jeet* hai. Ek gehri saans lo, aur khud ko thank you bolo.",
+   "dialogue_hi": "आज का ना तुम्हारी *जीत* है। एक गहरी साँस लो, और ख़ुद को थैंक यू बोलो।"
+  }
+ ],
+ "caption_lang": "hi",
+ "hook_hi": "आज किसी को ना बोला?",
+ "edit": {
+  "hook": "आज किसी को *ना* बोला?",
+  "hook_sub": "तो ये ज़रूर सुनो 👇",
+  "steps": [
+   {"text": "ख़ुद को थैंक यू बोलो", "emoji": "🙏", "word": "थैंक"}
+  ],
+  "cta": ["जो कभी ना नहीं बोल पाता", "💌"],
+  "cta_sub": "उसे भेजो, उसे हिम्मत चाहिए",
+  "cta_word": "साँस",
+  "follow": "Subscribe करो 🔔 रोज़ एक सच्ची बात",
+  "look": "b"
+ }
+}

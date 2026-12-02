@@ -149,7 +149,7 @@ comment question for the caption is given as `comment`.
 - YT title (vidIQ 59, beat 55): Raat 2 Baje Message Type Kiya, Mitaya, Phir Type Kiya 😅 #shorts
 - post: 22:00
 
-### 12. Aaj ki chhoti jeet — Pehli baar "na"
+### 12. Aaj ki chhoti jeet — Pehli baar "na" (used 2026-12-02)
 - hook: `Aaj kisi ko na bola?` | hook_hi: `आज किसी को ना बोला?`
 - s1: Aaj pehli baar kisi ko *na* bola, aur phir din bhar guilt mein ghoomte rahe?
   - आज पहली बार किसी को *ना* बोला, और फिर दिन भर गिल्ट में घूमते रहे?
