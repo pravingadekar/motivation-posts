@@ -30,3 +30,4 @@ vidiq week (29 Nov, 5 credits): breakouts this week are 6-17 s Shorts with one s
 views: 2026-12-01 YT public counts (yt-dlp): kadwa sach Shorts 26 Nov 1010, 27 Nov 1005, 30 Nov 284 after 1 day = best format (13-14 s, one bitter line + 🥀). apnapan avg 330 (best 25 Nov "Aaj sirf nahaye" 1001), natural-host 14-18 Nov avg 306, old generic 5-13 Nov avg 60. Long-form (do dost parts, book summaries) 7-75 views.
 2026-12-01 | NOTE (2 Dec run): daily/2026-12-01 (apnapan script 8, online hai reply nahi) was built and pushed but has no posted.txt and no Metricool post; not published. User decides.
 2026-12-02 | #21 (apnapan script 12, Aaj ki chhoti jeet, Flow dishghule 50 -> 20, 0 retakes, 17.1 s edit, look b) | Aaj kisi ko na bola? | 18:00
+2026-12-03 | #22 (kadwa sach P4 new, udhaar wala bhai, Flow dishghule 50 -> 20, 0 retakes, 15.0 s edit, look c) (kadwa sach) | Udhaar lete waqt bhai bolta tha | 18:00
