@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-03",
+ "topic": "22. (kadwa sach P4, Paisa aur badalte log) Udhaar wala bhai",
+ "hook": "Udhaar lete waqt bhai bolta tha",
+ "emotion": "slow, heavy, calm voice, a little hurt, like saying a bitter truth to a friend, small pause before the last line",
+ "caption_line": "Udhaar lete waqt 'bhai', wapas maango toh phone band 🥀",
+ "shots": [
+  {
+   "dialogue": "Udhaar lete waqt wo tumhe *bhai* bolta tha,",
+   "dialogue_hi": "उधार लेते वक़्त वो तुम्हें *भाई* बोलता था,"
+  },
+  {
+   "dialogue": "aaj paise wapas maango, toh *phone* hi nahi uthata.",
+   "dialogue_hi": "आज पैसे वापस माँगो, तो *फ़ोन* ही नहीं उठाता।"
+  },
+  {
+   "dialogue": "Paisa toh gaya, par ye *sabak* sasta mila.",
+   "dialogue_hi": "पैसा तो गया, पर ये *सबक़* सस्ता मिला।"
+  }
+ ],
+ "caption_lang": "hi",
+ "hook_hi": "उधार लेते वक़्त वो तुम्हें भाई बोलता था",
+ "edit": {
+  "hook": "उधार लेते वक़्त *भाई* बोलता था",
+  "hook_sub": "पूरा सुनना 👇",
+  "steps": [],
+  "cta": ["जिसने उधार देकर दोस्त खोया", "💌"],
+  "cta_sub": "उसे भेजो, वो समझेगा",
+  "cta_word": "सबक़",
+  "follow": "Subscribe करो 🔔 रोज़ एक सच्ची बात",
+  "look": "c"
+ }
+}
