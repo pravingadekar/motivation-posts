@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-04",
+ "topic": "23. (seekh test S1, lane R rishtedaar) Phoofa ji ka salary sawaal",
+ "hook": "Shaadi mein phoofa ji ne salary poochi",
+ "emotion": "energetic and warm, like a caring best friend, confident, a smile in the voice, stressing the key word",
+ "caption_line": "शादी में फूफा जी ने सबके सामने पूछा, \"बेटा, सैलरी कितनी है?\"",
+ "shots": [
+  {
+   "dialogue": "Shaadi mein phoofa ji ne sabke saamne poocha, beta, *salary* kitni hai?",
+   "dialogue_hi": "शादी में फूफा जी ने सबके सामने पूछा, बेटा, *सैलरी* कितनी है?"
+  },
+  {
+   "dialogue": "Yaar, kisi ne ye nahi poocha ki tum *khush* ho ya nahi.",
+   "dialogue_hi": "यार, किसी ने ये नहीं पूछा कि तुम *ख़ुश* हो या नहीं।"
+  },
+  {
+   "dialogue": "Isliye yaad rakhna: tumhari keemat tumhari salary se kahin *zyada* hai.",
+   "dialogue_hi": "इसलिए याद रखना: तुम्हारी क़ीमत तुम्हारी सैलरी से कहीं *ज़्यादा* है।"
+  }
+ ],
+ "caption_lang": "hi",
+ "hook_hi": "शादी में फूफा जी ने सबके सामने सैलरी पूछी",
+ "edit": {
+  "hook": "फूफा जी ने पूछा, *सैलरी* कितनी?",
+  "hook_sub": "आख़िरी लाइन सुनना 👇",
+  "steps": [],
+  "cta": [
+   "सीख: तुम सैलरी से बढ़कर हो",
+   "💡"
+  ],
+  "cta_sub": "किसे भेजोगे? 💌",
+  "cta_word": "याद",
+  "follow": "Subscribe करो 🔔 रोज़ एक सच्ची बात",
+  "look": "a"
+ }
+}
