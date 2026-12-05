@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-05",
+ "topic": "24. (seekh test S2, lane M maa-baap) Papa ka call kaata",
+ "hook": "Papa ka phone kaatkar likh diya, busy hoon",
+ "emotion": "energetic and warm, like a caring best friend, confident, a smile in the voice, stressing the key word",
+ "caption_line": "पापा का फ़ोन काटकर लिख दिया, \"बिज़ी हूँ, बाद में\"?",
+ "shots": [
+  {
+   "dialogue": "Papa ka phone kaatkar likh diya, *busy* hoon, baad mein?",
+   "dialogue_hi": "पापा का फ़ोन काटकर लिख दिया, *बिज़ी* हूँ, बाद में?"
+  },
+  {
+   "dialogue": "Yaar, papa ne kuch nahi kaha, bas agle din *phir* phone kiya.",
+   "dialogue_hi": "यार, पापा ने कुछ नहीं कहा, बस अगले दिन *फिर* फ़ोन किया।"
+  },
+  {
+   "dialogue": "Isliye yaad rakhna: aaj unhe tum *khud* phone karna, bas do minute ke liye.",
+   "dialogue_hi": "इसलिए याद रखना: आज उन्हें तुम *ख़ुद* फ़ोन करना, बस दो मिनट के लिए।"
+  }
+ ],
+ "caption_lang": "hi",
+ "hook_hi": "पापा का फ़ोन काटकर लिख दिया, बिज़ी हूँ",
+ "edit": {
+  "hook": "पापा का फ़ोन काटा, लिखा *बिज़ी* हूँ",
+  "hook_sub": "किसकी याद आई? 👇",
+  "steps": [],
+  "cta": ["सीख: आज पापा को ख़ुद फ़ोन करो", "💡"],
+  "cta_sub": "किसे भेजोगे? 💌",
+  "cta_word": "याद",
+  "follow": "Subscribe करो 🔔 रोज़ एक सच्ची बात",
+  "look": "b"
+ }
+}
