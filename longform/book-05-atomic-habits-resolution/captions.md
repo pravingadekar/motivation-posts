@@ -5,9 +5,9 @@ All times are the peak hours from Metricool's best-time data for Dec 26-31, 2026
 
 | # | Date & time | Video | Networks |
 |---|---|---|---|
-| 1 | Mon 28 Dec 2026, 4:00 PM | Resolution2027_Long.mp4 (4:58) + Thumbnail_Resolution2027.jpg | YouTube (video), Facebook (post) |
-| 2 | Tue 29 Dec 2026, 10:00 AM | Resolution2027_ShortA.mp4 (51 s) | Instagram Reel, Facebook Reel, YouTube Short |
-| 3 | Wed 30 Dec 2026, 10:00 AM | Resolution2027_ShortB.mp4 (53 s) | Instagram Reel, Facebook Reel, YouTube Short |
+| 1 | Mon 28 Dec 2026, 4:00 PM | Resolution2027_Long.mp4 (3:35) + Thumbnail_Resolution2027.jpg | YouTube (video), Facebook (post) |
+| 2 | Tue 29 Dec 2026, 10:00 AM | Resolution2027_ShortA.mp4 (36 s) | Instagram Reel, Facebook Reel, YouTube Short |
+| 3 | Wed 30 Dec 2026, 10:00 AM | Resolution2027_ShortB.mp4 (42 s) | Instagram Reel, Facebook Reel, YouTube Short |
 
 Why these slots: YouTube peaks at 4 PM on weekdays; Instagram and Facebook peak at 10 AM, and
 Wednesday 10 AM is the strongest morning of the week. The long video goes out first so the
@@ -28,13 +28,13 @@ New Year Resolution हर साल क्यों टूटते हैं? 
 
 ⏱️ Chapters
 0:00 हर साल वही कहानी
-0:49 वजह 1: गोल है, सिस्टम नहीं
-1:29 वजह 2: पहचान नहीं बदली
-2:03 वजह 3: बहुत बड़ी शुरुआत
-2:40 वजह 4: माहौल वही पुराना
-3:15 वजह 5: एक दिन चूके, सब छोड़ा
-3:39 2027 का प्लान: 4 नियम
-4:19 1% का जादू
+0:34 वजह 1: गोल है, सिस्टम नहीं
+1:01 वजह 2: पहचान नहीं बदली
+1:24 वजह 3: बहुत बड़ी शुरुआत
+1:50 वजह 4: माहौल वही पुराना
+2:16 वजह 5: एक दिन चूके, सब छोड़ा
+2:36 2027 का प्लान: 4 नियम
+3:05 1% का जादू
 
 💬 कमेंट में बताओ: 2027 में आप कौन सी एक आदत बनाने वाले हो?
 🔔 ऐसी ही किताबों की आसान हिंदी समरी के लिए Subscribe करो।
