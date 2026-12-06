@@ -36,3 +36,4 @@ views: 2026-12-01 YT public counts (yt-dlp): kadwa sach Shorts 26 Nov 1010, 27 N
 2026-12-05 | #24 (seekh test S2, lane M maa-baap, papa ka call kaata, Flow dishghule 50 -> 20, 0 retakes, 18.1 s edit, look b) (seekh test) | Papa ka phone kaatkar likh diya, busy hoon | 18:00
 2026-12-06 | #25 (seekh test S3, apnapan Raat 2 baje, gita 2.14, ye raat bhi guzregi, Flow dishghule 50 -> 20, 0 retakes, 19.7 s edit, look c) (seekh test) | Raat ke do baje, wahi purani baat | 22:00
 views: 2026-11-30 #19 kadwa sach M2 "Maa ka phone" YT 398 (best, Metricool 6 Dec, avg view 5 s) | 2026-12-02 #21 apnapan "Pehli baar Na bola" YT 4 (worst; Metricool lag, 3-5 Dec reels not in yet). vidIQ 0 credits (reset 27 Dec), no outlier research this week.
+2026-12-06 | Book 6 (Essentialism, Greg McKeown): long video 17:56 sched 8 Dec 20:00 YT+FB (456268430). First book with own cover_theme (teal + path). Voice Sarvam anand. | हर काम को हाँ? इसलिए थके हो | 8 Dec 20:00
