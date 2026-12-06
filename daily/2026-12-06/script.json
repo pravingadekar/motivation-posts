@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-06",
+ "topic": "25. (seekh test S3, apnapan, Raat 2 baje, Gita 2.14) Ye raat bhi guzregi",
+ "hook": "Raat ke do baje, phone haath mein, wahi purani baat",
+ "emotion": "energetic and warm, like a caring best friend, confident, a smile in the voice, stressing the key word",
+ "caption_line": "रात के दो बजे, फ़ोन हाथ में, और दिमाग़ में वही पुरानी बात?",
+ "shots": [
+  {
+   "dialogue": "Raat ke do baje, phone haath mein, aur dimaag mein wahi *purani* baat?",
+   "dialogue_hi": "रात के दो बजे, फ़ोन हाथ में, और दिमाग़ में वही *पुरानी* बात?"
+  },
+  {
+   "dialogue": "Yaar, Gita mein Shri Krishna kehte hain, sukh-dukh sardi-garmi ki tarah *aate-jaate* hain.",
+   "dialogue_hi": "यार, गीता में श्रीकृष्ण कहते हैं, सुख-दुख सर्दी-गर्मी की तरह *आते-जाते* हैं।"
+  },
+  {
+   "dialogue": "Isliye yaad rakhna, ye raat bhi *guzregi*. Ab phone rakho aur so jao.",
+   "dialogue_hi": "इसलिए याद रखना, ये रात भी *गुज़रेगी*। अब फ़ोन रखो और सो जाओ।"
+  }
+ ],
+ "caption_lang": "hi",
+ "hook_hi": "रात के दो बजे, फ़ोन हाथ में, वही पुरानी बात",
+ "edit": {
+  "hook": "रात के 2 बजे, वही *पुरानी* बात?",
+  "hook_sub": "पूरा सुनना 👇",
+  "steps": [],
+  "cta": ["सीख: ये रात भी गुज़रेगी", "💡"],
+  "cta_sub": "किसे भेजोगे? 💌",
+  "cta_word": "याद",
+  "follow": "Subscribe करो 🔔 रोज़ एक सच्ची बात",
+  "look": "c"
+ }
+}
