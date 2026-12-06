@@ -11,7 +11,7 @@ Every new style or voice test gets one line here (and the sample file goes in th
 | E1 | HF edit / normal edit | daily Shorts (kadwa sach + Meera) | `python tools/edit_hf.py daily/D` (hook card, karaoke captions below face, step cards, share CTA, fixed follow pill) | samples/edit/motivation_A_old_edit.mp4 | **DEFAULT** |
 | E2 | pro edit | only if Pravin asks | script.json `edit` gets `"pro": true` + `"broll"` list (phone-call / chat cards over blurred host, framing per shot, grade, grain, riser/boom) | samples/edit/motivation_B_pro_edit.mp4 | not used (1 Dec decision below) |
 | E3 | plain / basic | fallback only | `tools/reel.py build` output, kept as `reel_basic.mp4` | any `daily/*/reel_basic.mp4` | fallback |
-| E4 | book cover style | book summaries (long-form) | `tools/book_video.py voice/build/thumb DIR` (black + glow, cover left, typing Hindi captions right, magenta key words, waveform) | longform/book-03-five-regrets/video.mp4 | **DEFAULT** for books |
+| E4 | book cover style | book summaries (long-form) | `tools/book_video.py voice/build/thumb DIR` (black + glow, cover left, typing Hindi captions right, magenta key words, waveform) | longform/book-03-five-regrets/video.mp4 | **DEFAULT** for books; cover + thumbnail must change every book (rule below, 6 Dec) |
 | E5 | story illustrations | old long-form stories | `tools/story_video.py` (ChatGPT images, neutral colours, no golden tint) | longform/do-dost/full/do_dost_full.mp4 | paused (books replaced it) |
 | E6 | news reel | local news reels | `tools/news_reel.py` + `tools/news_voice.py` | news/2026-11-30-akurdi-bhukamp/ | test |
 
@@ -39,6 +39,22 @@ Voice samples to play: samples/voice/ (21-voice male roster, old male/female, ra
 "Jada editing, different different, sirf Trade With Captain pe; baaki sab ka most time same hi rahega."
 - Motivational guru stays on its fixed look: E1 for Shorts, E4 for books. Do not try new edit styles here unless asked.
 - Weekly variety for YT policy comes from the script format (kadwa sach / apnapan / story-type line), not the edit.
+
+## Book cover + thumbnail rule (Pravin, 6 Dec 2026)
+"Jo book ka cover use hota hai woh har video mein same design hota hai, har book pe alag alag cover rakho, aur thumbnail ka text bhi accha design karo."
+Problem: books #2-#5 all used the same drawn cover (yellow gradient + sun-mountain art) and the same thumbnail
+(cover left, 3 centred lines yellow/white/cyan). That is also YT guard point 1 (same layout 3+ uploads in a row).
+- **Har book ka apna cover.** New colour palette, new art that shows the book's idea (e.g. focus = one bright path or
+  target, anxiety = calm water, habits = small steps), new title layout and font. Never the yellow sun-mountain cover again.
+  Cover shows the real book title + author (credit), but the art is our own drawing, not the publisher's cover.
+  Before building, check the last 3 books' covers (`longform/book-*/thumbnail.jpg`): no palette or art may repeat.
+- **Thumbnail text, better design.** 2-3 short lines max; one big hook word or phrase; the key word in a coloured
+  patti/box or thick outline (not plain shadow text); text colours match that book's cover palette; layout changes
+  book to book (text left/right, cover tilt, size). Readable on a phone at small size.
+- Same palette + layout never 3 books in a row (cover, video background glow and thumbnail together).
+- Code: `tools/book_video.py` cover_png/thumb still has one hard-coded yellow design; needs a per-book `cover_theme`
+  in script.json before book #6 is built.
+- Book queue: #1-#5 done (#5 Atomic Habits scheduled 28 Dec). **Next = #6 Essentialism (Greg McKeown)**, focus lane.
 
 ## Policy check (YT guard, done 1 Dec 2026)
 | Policy point | How we meet it |
