@@ -52,8 +52,12 @@ Problem: books #2-#5 all used the same drawn cover (yellow gradient + sun-mounta
   patti/box or thick outline (not plain shadow text); text colours match that book's cover palette; layout changes
   book to book (text left/right, cover tilt, size). Readable on a phone at small size.
 - Same palette + layout never 3 books in a row (cover, video background glow and thumbnail together).
-- Code: `tools/book_video.py` cover_png/thumb still has one hard-coded yellow design; needs a per-book `cover_theme`
-  in script.json before book #6 is built.
+- Code (done 6 Dec): script.json `"cover_theme": {"palette", "art", "layout", "thumb"}` in `tools/book_video.py`.
+  Palettes teal / midnight / coral / forest / plum / crimson (gold = old look, don't reuse); art hills / path / waves /
+  steps / target; cover layout classic / band / bottom; thumb right / left. The video's glow + embers take the palette
+  colour too. `thumb` prints a WARNING if palette, art or thumb layout would repeat 3 books in a row.
+  Thumb lines: 1 = big hook (outlined, palette colour), 2 = white, 3 = in the coloured patti; lines auto-shrink to one row.
+  Book #6 samples: `longform/book-06-essentialism/check/options_abc.jpg` (A teal+path, B midnight+target, C crimson+path).
 - Book queue: #1-#5 done (#5 Atomic Habits scheduled 28 Dec). **Next = #6 Essentialism (Greg McKeown)**, focus lane.
 
 ## Policy check (YT guard, done 1 Dec 2026)
