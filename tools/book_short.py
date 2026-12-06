@@ -12,7 +12,7 @@ import subprocess
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from book_video import FONT, GAP, Painter, load, page  # noqa: E402
+from book_video import FONT, GAP, Painter, load, page, theme_of  # noqa: E402
 from story_video import duration  # noqa: E402
 
 W, H = 1080, 1920
@@ -38,11 +38,18 @@ def main(d, name, first, last, hook, cta):
     a, b = seg_times(d, int(first), int(last))
     a, b = max(0, a - 0.25), b + 0.6
     h1, h2 = (html.escape(x) for x in hook.split("|"))
+    # colours follow the book's cover_theme (rule 6 Dec 2026); old books keep the yellow look
+    s = load(d)
+    if s.get("cover_theme"):
+        t = theme_of(s)
+        hc, cbg, cink = t["hl"], t["box"], t["box_ink"]
+    else:
+        hc, cbg, cink = "#ffe500", "#ffe500", "#111"
     ov = os.path.join(out, f"{name}_ov.png")
     css = f"""body{{width:{W}px;height:{H}px;position:relative;font-family:{FONT};font-weight:700;text-align:center}}
 .h{{position:absolute;left:40px;right:40px;top:70px;line-height:1.15;text-shadow:0 6px 18px rgba(0,0,0,.9)}}
-.a{{font-size:86px;color:#ffe500}} .b{{font-size:64px;color:#fff;margin-top:10px}}
-.c{{position:absolute;left:90px;right:90px;bottom:150px;font-size:46px;color:#111;background:#ffe500;border-radius:60px;padding:22px 30px}}"""
+.a{{font-size:86px;color:{hc}}} .b{{font-size:64px;color:#fff;margin-top:10px}}
+.c{{position:absolute;left:90px;right:90px;bottom:150px;font-size:46px;color:{cink};background:{cbg};border-radius:60px;padding:22px 30px}}"""
     body = f"<div class='h'><div class='a'>{h1}</div><div class='b'>{h2}</div></div><div class='c'>{html.escape(cta)}</div>"
     p = Painter()
     try:
