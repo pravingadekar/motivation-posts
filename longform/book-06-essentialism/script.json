@@ -1,0 +1,31 @@
+{
+ "book_en": "ESSENTIALISM",
+ "author_en": "GREG McKEOWN",
+ "tagline_en": "DO LESS, BUT DO WHAT MATTERS",
+ "cover_lines": [
+  [
+   "ESSENTIAL-",
+   62
+  ],
+  [
+   "ISM",
+   86
+  ]
+ ],
+ "voice": "sarvam:anand_hi_documentary",
+ "model": "bulbul:v4-flash",
+ "pace": 1.1,
+ "thumb": [
+  "हर काम को हाँ?",
+  "इसलिए थके हो",
+  "ना कहना सीखो"
+ ],
+ "note": "Book #6 Essentialism, Greg McKeown. Look chosen by Pravin 6 Dec 2026: option A (teal + path, band cover, thumb right). Script not written yet; thumb lines are a placeholder until the script is approved. Ideas in our own words with desi examples; no lines copied or translated.",
+ "segments": [],
+ "cover_theme": {
+  "palette": "teal",
+  "art": "path",
+  "layout": "band",
+  "thumb": "right"
+ }
+}

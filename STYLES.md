@@ -58,6 +58,8 @@ Problem: books #2-#5 all used the same drawn cover (yellow gradient + sun-mounta
   colour too. `thumb` prints a WARNING if palette, art or thumb layout would repeat 3 books in a row.
   Thumb lines: 1 = big hook (outlined, palette colour), 2 = white, 3 = in the coloured patti; lines auto-shrink to one row.
   Book #6 samples: `longform/book-06-essentialism/check/options_abc.jpg` (A teal+path, B midnight+target, C crimson+path).
+  **Pravin chose A for book #6** (teal + path, band cover, thumb right; in its script.json). So books #7 and #8 must
+  not both use teal, path or thumb right again.
 - Book queue: #1-#5 done (#5 Atomic Habits scheduled 28 Dec). **Next = #6 Essentialism (Greg McKeown)**, focus lane.
 
 ## Policy check (YT guard, done 1 Dec 2026)
