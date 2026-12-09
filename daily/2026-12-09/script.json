@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-09",
+ "topic": "26. (seekh test S6, apnapan, Aaj ki chhoti jeet) Roz thoda, bas roz",
+ "hook": "Aaj gym nahi gaye, par das minute tahal liye",
+ "emotion": "energetic and warm, like a caring best friend, confident, a smile in the voice, stressing the key word",
+ "caption_line": "आज जिम नहीं गए, पर दस मिनट टहल लिए?",
+ "shots": [
+  {
+   "dialogue": "Aaj gym nahi gaye, par das minute *tahal* liye?",
+   "dialogue_hi": "आज जिम नहीं गए, पर दस मिनट *टहल* लिए?"
+  },
+  {
+   "dialogue": "Arre yaar, ye bhi *jeet* hai, hum bas ise ginte nahi.",
+   "dialogue_hi": "अरे यार, ये भी *जीत* है, हम बस इसे गिनते नहीं।"
+  },
+  {
+   "dialogue": "Isliye yaad rakhna: roz thoda, kabhi-kabhi bahut se *behtar* hai. Shabaash!",
+   "dialogue_hi": "इसलिए याद रखना: रोज़ थोड़ा, कभी-कभी बहुत से *बेहतर* है। शाबाश!"
+  }
+ ],
+ "caption_lang": "hi",
+ "hook_hi": "आज जिम नहीं गए, पर दस मिनट टहल लिए",
+ "edit": {
+  "hook": "जिम नहीं गए, पर *टहल* लिए?",
+  "hook_sub": "आख़िरी लाइन सुनना 👇",
+  "steps": [],
+  "cta": ["सीख: रोज़ थोड़ा, बस रोज़", "💡"],
+  "cta_sub": "किसे भेजोगे? 💌",
+  "cta_word": "याद",
+  "follow": "Subscribe करो 🔔 रोज़ एक सच्ची बात",
+  "look": "a"
+ }
+}
