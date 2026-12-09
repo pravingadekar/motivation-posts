@@ -37,3 +37,5 @@ views: 2026-12-01 YT public counts (yt-dlp): kadwa sach Shorts 26 Nov 1010, 27 N
 2026-12-06 | #25 (seekh test S3, apnapan Raat 2 baje, gita 2.14, ye raat bhi guzregi, Flow dishghule 50 -> 20, 0 retakes, 19.7 s edit, look c) (seekh test) | Raat ke do baje, wahi purani baat | 22:00
 views: 2026-11-30 #19 kadwa sach M2 "Maa ka phone" YT 398 (best, Metricool 6 Dec, avg view 5 s) | 2026-12-02 #21 apnapan "Pehli baar Na bola" YT 4 (worst; Metricool lag, 3-5 Dec reels not in yet). vidIQ 0 credits (reset 27 Dec), no outlier research this week.
 2026-12-06 | Book 6 (Essentialism, Greg McKeown): long video 17:56 sched 8 Dec 20:00 YT+FB (456268430). First book with own cover_theme (teal + path). Voice Sarvam anand. | हर काम को हाँ? इसलिए थके हो | 8 Dec 20:00
+2026-12-07, 2026-12-08 | NOTE (9 Dec run): no daily reel folders for 7 Dec (S4) and 8 Dec (S5, Gita 2.47); scripts S4/S5 still unused.
+2026-12-09 | #26 (seekh test S6, apnapan, Aaj ki chhoti jeet, gym nahi gaye par tahal liye, Flow dishghule 50 -> 20, 0 retakes, shot 2 tail trimmed by hand (1 s unscripted sound + dead air), 15.5 s edit, look a) (seekh test) | Gym nahi gaye, par das minute tahal liye? | 18:00
