@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-10",
+ "topic": "27. (seekh test S7, lane Z zindagi) Highlight se zindagi mat tolo",
+ "hook": "Instagram par dost ki nayi car dekhi, aur mann bhaari ho gaya",
+ "emotion": "energetic and warm, like a caring best friend, confident, a smile in the voice, stressing the key word",
+ "caption_line": "इंस्टाग्राम पर दोस्त की नई कार देखी, और मन भारी हो गया?",
+ "shots": [
+  {
+   "dialogue": "Instagram par dost ki nayi car dekhi, aur mann *bhaari* ho gaya?",
+   "dialogue_hi": "इंस्टाग्राम पर दोस्त की नई कार देखी, और मन *भारी* हो गया?"
+  },
+  {
+   "dialogue": "Yaar, uski EMI aur uski tension photo mein *nahi* dikhti.",
+   "dialogue_hi": "यार, उसकी EMI और उसकी टेंशन फ़ोटो में *नहीं* दिखती।"
+  },
+  {
+   "dialogue": "Isliye yaad rakhna: tumhari kahani alag hai, use kisi ki highlight se mat *tolo*.",
+   "dialogue_hi": "इसलिए याद रखना: तुम्हारी कहानी अलग है, उसे किसी की हाइलाइट से मत *तौलो*।"
+  }
+ ],
+ "caption_lang": "hi",
+ "hook_hi": "इंस्टाग्राम पर दोस्त की नई कार देखी, और मन भारी हो गया",
+ "edit": {
+  "hook": "दोस्त की नई *कार* देखी, मन भारी?",
+  "hook_sub": "सच लगे तो भेजो 💌",
+  "steps": [],
+  "cta": ["सीख: हाइलाइट से ज़िंदगी मत तौलो", "💡"],
+  "cta_sub": "किसे भेजोगे? 💌",
+  "cta_word": "याद",
+  "follow": "Subscribe करो 🔔 रोज़ एक सच्ची बात",
+  "look": "b"
+ }
+}
