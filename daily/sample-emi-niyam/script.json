@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-11",
+ "topic": "S11 sample (named rule, lane P/R) EMI ka niyam: dikhawa ek din, EMI paanch saal",
+ "hook": "Shaadi mein dikhawe ke liye loan liya",
+ "emotion": "energetic and warm, like a caring best friend, confident, a smile in the voice, stressing the key word",
+ "caption_line": "शादी में दिखावे के लिए लोन लिया? EMI का नियम 💸",
+ "shots": [
+  {
+   "dialogue": "Shaadi mein dikhawe ke liye loan liya, sabne kaha, waah, kya *shaadi* thi!",
+   "dialogue_hi": "शादी में दिखावे के लिए लोन लिया, सबने कहा, वाह, क्या *शादी* थी!"
+  },
+  {
+   "dialogue": "Yaar, taareef ek din ki thi, aur EMI poore *paanch saal* ki.",
+   "dialogue_hi": "यार, तारीफ़ एक दिन की थी, और EMI पूरे *पाँच साल* की।"
+  },
+  {
+   "dialogue": "Isliye yaad rakhna: izzat dikhawe se nahi, *sukoon* se banti hai.",
+   "dialogue_hi": "इसलिए याद रखना: इज़्ज़त दिखावे से नहीं, *सुकून* से बनती है।"
+  }
+ ],
+ "caption_lang": "hi",
+ "hook_hi": "EMI का नियम 💸",
+ "edit": {
+  "hook": "EMI का *नियम* 💸",
+  "hook_sub": "आख़िरी लाइन सुनना 👇",
+  "steps": [],
+  "cta": ["सीख: दिखावा एक दिन, EMI पाँच साल", "💡"],
+  "cta_sub": "किसे भेजोगे? 💌",
+  "cta_word": "याद",
+  "follow": "Subscribe करो 🔔 रोज़ एक सच्ची बात",
+  "look": "c"
+ }
+}

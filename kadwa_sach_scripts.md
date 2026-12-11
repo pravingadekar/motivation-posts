@@ -114,6 +114,17 @@ S5 (Tue 8 Dec, C, GITA 2.47) एग्ज़ाम से एक रात प�
 S6 (used 2026-12-09) (Wed 9 Dec, apnapan, Aaj ki chhoti jeet) आज जिम नहीं गए, पर दस मिनट टहल लिए? | अरे यार, ये भी जीत है, हम बस इसे गिनते नहीं। | इसलिए याद रखना: रोज़ थोड़ा, कभी-कभी बहुत से बेहतर है। शाबाश! card: सीख: रोज़ थोड़ा, बस रोज़
 S7 (used 2026-12-10) (Thu 10 Dec, Z) इंस्टाग्राम पर दोस्त की नई कार देखी, और मन भारी हो गया? | यार, उसकी EMI और उसकी टेंशन फ़ोटो में नहीं दिखती। | इसलिए याद रखना: तुम्हारी कहानी अलग है, उसे किसी की हाइलाइट से मत तौलो। card: सीख: हाइलाइट से ज़िंदगी मत तौलो
 
+### Swabhav / fitrat (user, 11 Dec 2026: inspired by an FB reel "You Can't Change Their True Nature... Hard Truth About People"; own lines, only the topic taken)
+S8 (R/Z, seekh shape) जिसे तुमने दस बार माफ़ किया, उसने ग्यारहवीं बार भी वही किया? | यार, लोग बातों से नहीं बदलते, अपनी आदत से चलते हैं। | इसलिए याद रखना: किसी को बदलने में नहीं, अपनी दूरी तय करने में ताक़त लगाओ। card: सीख: बदलो मत, दूरी तय करो
+S9 (Z, kadwa sach shape) बिच्छू को पानी से बचाओगे, तो भी वो डंक मारेगा। | उसकी फ़ितरत डंक है, तुम्हारी फ़ितरत मदद। | अपनी फ़ितरत मत छोड़ो, बस हाथ थोड़ा दूर रखो।
+S10 (R, kadwa sach shape) जो तुम्हारी पीठ पीछे बात करता है, | वो तुम्हारे सामने सबसे मीठा बोलता है। | लोग चेहरा बदलते हैं, स्वभाव नहीं।
+
+### Named-rule scripts (user picked #1 on 11 Dec 2026; "rule ka naam" = more saves, from the FB page analysis)
+S11 (sample made 2026-12-11, not posted) "EMI का नियम" (P/R, seekh shape, ~20 s) शादी में दिखावे के लिए लोन लिया, सबने कहा, "वाह, क्या शादी थी!" | यार, तारीफ़ एक दिन की थी, और EMI पूरे पाँच साल की। | इसलिए याद रखना: इज़्ज़त दिखावे से नहीं, सुकून से बनती है। card: सीख: दिखावा एक दिन, EMI पाँच साल
+  hook: EMI का नियम 💸 | title: Shaadi Ka Dikhawa, 5 Saal Ki EMI… EMI Ka Niyam | Kadwa Sach 🥀 #shorts
+  caption: EMI का नियम 💸 तारीफ़ एक दिन की, EMI पाँच साल की। / Ye us dost ko bhejo jo dikhawe ke liye loan le raha hai 💌 / #kadwasach #paisaaurrishte #hindimotivation #lifelessons #shorts / (AI-generated video)
+  tags: kadwa sach, paisa aur rishte, shaadi ka kharcha, emi, dikhawa, hindi motivation, life lessons hindi, kadwa sach status
+
 ### Gita lines (user, 3 Dec 2026: "thodi bahut Shri Krishna Bhagavad Gita ke vichar bhi add karo")
 2 of the 7 test reels (S3, S5) carry one Gita teaching in shot 2. Rules: only a REAL verse, told in our own simple
 words that keep its meaning (never invent a "Krishna said" quote; most viral ones are fake); cite the verse in
