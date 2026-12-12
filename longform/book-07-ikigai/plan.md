@@ -1,4 +1,4 @@
-# Book Summary #7: Ikigai (PLAN, kuch bhi schedule nahi hua)
+# Book Summary #7: Ikigai (PLAN; scheduled 12 Dec 2026, see posted.txt)
 
 Book: **Ikigai**, Héctor García & Francesc Miralles. Chuna Pravin ne 12 Dec 2026 ko
 (options the: Ikigai, How to Win Friends, Mindset, Psychology of Money).

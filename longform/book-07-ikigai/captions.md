@@ -1,4 +1,4 @@
-# Book Summary #7: upload details (DRAFT, Pravin ki haan ke baad schedule)
+# Book Summary #7: upload details (SCHEDULED 12 Dec 2026, see posted.txt)
 
 ## Long video: 18 Dec 2026, 20:00 IST, YouTube (video) + Facebook (POST)
 **Title (YT):**
