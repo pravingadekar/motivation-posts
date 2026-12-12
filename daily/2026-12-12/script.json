@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-12",
+ "topic": "28. (seekh test S4, Sat lane M maa-baap) Boss ka gussa mummy par: aaj mummy ko sorry bolo",
+ "hook": "Boss ki daant sunkar aaye, aur ghar par mummy par chilla diye",
+ "emotion": "energetic and warm, like a caring best friend, confident, a smile in the voice, stressing the key word",
+ "caption_line": "बॉस की डाँट सुनकर आए, और घर पर मम्मी पर चिल्ला दिए?",
+ "shots": [
+  {
+   "dialogue": "Boss ki daant sunkar aaye, aur ghar par mummy par *chilla* diye?",
+   "dialogue_hi": "बॉस की डाँट सुनकर आए, और घर पर मम्मी पर *चिल्ला* दिए?"
+  },
+  {
+   "dialogue": "Yaar, gussa wahin nikalta hai, jahan pata hai koi chhodkar *nahi* jaayega.",
+   "dialogue_hi": "यार, गुस्सा वहीं निकलता है, जहाँ पता है कोई छोड़कर *नहीं* जाएगा।"
+  },
+  {
+   "dialogue": "Isliye yaad rakhna: aaj mummy ko ek *sorry* bol dena, bas itna kaafi hai.",
+   "dialogue_hi": "इसलिए याद रखना: आज मम्मी को एक *सॉरी* बोल देना, बस इतना काफ़ी है।"
+  }
+ ],
+ "caption_lang": "hi",
+ "hook_hi": "बॉस की डाँट सुनकर आए, और घर पर मम्मी पर चिल्ला दिए",
+ "edit": {
+  "hook": "बॉस का गुस्सा, *मम्मी* पर?",
+  "hook_sub": "पूरा सुनना 👇",
+  "steps": [],
+  "cta": ["सीख: आज मम्मी को सॉरी बोलो", "💡"],
+  "cta_sub": "किसे भेजोगे? 💌",
+  "cta_word": "याद",
+  "follow": "Subscribe करो 🔔 रोज़ एक सच्ची बात",
+  "look": "a"
+ }
+}
