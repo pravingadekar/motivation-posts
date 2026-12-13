@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-13",
+ "topic": "29. (seekh test S5, Sun apnapan night, GITA 2.47) Exam se ek raat pehle: mehnat par dhyan, nateeje par nahi",
+ "hook": "Exam se ek raat pehle, poori kitaab baaki",
+ "emotion": "energetic and warm, like a caring best friend, confident, a smile in the voice, stressing the key word",
+ "caption_line": "एग्ज़ाम से एक रात पहले, पूरी किताब बाक़ी और दिल में डर?",
+ "shots": [
+  {
+   "dialogue": "Exam se ek raat pehle, poori kitaab baaki aur dil mein *darr*?",
+   "dialogue_hi": "एग्ज़ाम से एक रात पहले, पूरी किताब बाक़ी और दिल में *डर*?"
+  },
+  {
+   "dialogue": "Suno, Gita mein Shri Krishna kehte hain, tumhara haq *mehnat* par hai, nateeje par nahi.",
+   "dialogue_hi": "सुनो, गीता में श्रीकृष्ण कहते हैं, तुम्हारा हक़ *मेहनत* पर है, नतीजे पर नहीं।"
+  },
+  {
+   "dialogue": "Isliye yaad rakhna: result ki fikr chhodo, aaj jitna ho sake, *dil* se padho.",
+   "dialogue_hi": "इसलिए याद रखना: रिज़ल्ट की फ़िक्र छोड़ो, आज जितना हो सके, *दिल* से पढ़ो।"
+  }
+ ],
+ "caption_lang": "hi",
+ "hook_hi": "एग्ज़ाम से एक रात पहले, पूरी किताब बाक़ी",
+ "edit": {
+  "hook": "एग्ज़ाम कल, किताब *पूरी* बाक़ी?",
+  "hook_sub": "आख़िरी लाइन सुनना 👇",
+  "steps": [],
+  "cta": ["सीख: मेहनत पर ध्यान, नतीजे पर नहीं", "💡"],
+  "cta_sub": "किसे भेजोगे? 💌",
+  "cta_word": "याद",
+  "follow": "Subscribe करो 🔔 रोज़ एक सच्ची बात",
+  "look": "b"
+ }
+}
