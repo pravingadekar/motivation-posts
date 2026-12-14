@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-14",
+ "topic": "30. (seekh test S12 new, Mon lane O office) Chhutti ke din boss ka message: office baad mein, ghar pehle",
+ "hook": "Chhutti ke din bhi boss ka message",
+ "emotion": "energetic and warm, like a caring best friend, confident, a smile in the voice, stressing the key word",
+ "caption_line": "छुट्टी के दिन भी बॉस का मैसेज आया, और खाना छोड़कर लैपटॉप खोल लिया?",
+ "shots": [
+  {
+   "dialogue": "Chhutti ke din bhi boss ka message aaya, aur khana chhodkar *laptop* khol liya?",
+   "dialogue_hi": "छुट्टी के दिन भी बॉस का मैसेज आया, और खाना छोड़कर *लैपटॉप* खोल लिया?"
+  },
+  {
+   "dialogue": "Yaar, office mein tumhari jagah koi bhi le lega, par *ghar* mein koi nahi.",
+   "dialogue_hi": "यार, ऑफिस में तुम्हारी जगह कोई भी ले लेगा, पर *घर* में कोई नहीं।"
+  },
+  {
+   "dialogue": "Isliye yaad rakhna: aaj laptop band karo, aur ghar walon ke saath *khana* khao.",
+   "dialogue_hi": "इसलिए याद रखना: आज लैपटॉप बंद करो, और घर वालों के साथ *खाना* खाओ।"
+  }
+ ],
+ "caption_lang": "hi",
+ "hook_hi": "छुट्टी के दिन भी बॉस का मैसेज",
+ "edit": {
+  "hook": "छुट्टी में भी *बॉस* का मैसेज?",
+  "hook_sub": "किसकी याद आई? 👇",
+  "steps": [],
+  "cta": ["सीख: ऑफिस बाद में, घर पहले", "💡"],
+  "cta_sub": "किसे भेजोगे? 💌",
+  "cta_word": "याद",
+  "follow": "Subscribe करो 🔔 रोज़ एक सच्ची बात",
+  "look": "c"
+ }
+}
