@@ -1,0 +1,3 @@
+look a
+wrote daily/2026-12-15\hf/index.html (22.42s, 114 tweens)
+edited reel: daily/2026-12-15\reel.mp4 (22.4s); plain build kept as daily/2026-12-15\reel_basic.mp4; review daily/2026-12-15/check/hf_*.jpg

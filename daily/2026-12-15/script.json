@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-15",
+ "topic": "31. (seekh test S13 new, Tue lane C college) Class mein sawaal poochhne se darr: sawaal poochhna kamzori nahi",
+ "hook": "Class mein sawaal tha, par haath neeche kar liya",
+ "emotion": "energetic and warm, like a caring best friend, confident, a smile in the voice, stressing the key word",
+ "caption_line": "क्लास में सवाल पूछना था, पर सब हँसेंगे सोचकर हाथ नीचे कर लिया?",
+ "shots": [
+  {
+   "dialogue": "Class mein sawaal poochhna tha, par sab hasenge sochkar *haath* neeche kar liya?",
+   "dialogue_hi": "क्लास में सवाल पूछना था, पर सब हँसेंगे सोचकर *हाथ* नीचे कर लिया?"
+  },
+  {
+   "dialogue": "Yaar, aadhi class ke mann mein wahi *sawaal* tha, bas kisi ne poochha nahi.",
+   "dialogue_hi": "यार, आधी क्लास के मन में वही *सवाल* था, बस किसी ने पूछा नहीं।"
+  },
+  {
+   "dialogue": "Isliye yaad rakhna: kal sabse pehle haath uthana, sawaal poochhna *kamzori* nahi.",
+   "dialogue_hi": "इसलिए याद रखना: कल सबसे पहले हाथ उठाना, सवाल पूछना *कमज़ोरी* नहीं।"
+  }
+ ],
+ "caption_lang": "hi",
+ "hook_hi": "क्लास में सवाल था, पर हाथ नीचे कर लिया",
+ "edit": {
+  "hook": "सवाल था, पर *हाथ* नीचे?",
+  "hook_sub": "सच लगे तो भेजो 💌",
+  "steps": [],
+  "cta": ["सीख: सवाल पूछो, डरो मत", "💡"],
+  "cta_sub": "किसे भेजोगे? 💌",
+  "cta_word": "याद",
+  "follow": "Subscribe करो 🔔 रोज़ एक सच्ची बात",
+  "look": "a"
+ }
+}
