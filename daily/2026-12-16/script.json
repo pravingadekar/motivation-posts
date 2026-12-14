@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-16",
+ "topic": "32. (seekh test S14 new, Wed apnapan, Aaj ki chhoti jeet) Phone kam, kitaab ke das panne: roz das panne",
+ "hook": "Aaj phone kam chalaya, das panne padh liye",
+ "emotion": "energetic and warm, like a caring best friend, confident, a smile in the voice, stressing the key word",
+ "caption_line": "आज फ़ोन कम चलाया, और किताब के दस पन्ने पढ़ लिए?",
+ "shots": [
+  {
+   "dialogue": "Aaj phone kam chalaya, aur kitaab ke das *panne* padh liye?",
+   "dialogue_hi": "आज फ़ोन कम चलाया, और किताब के दस *पन्ने* पढ़ लिए?"
+  },
+  {
+   "dialogue": "Arre yaar, ye chhoti baat nahi, aaj tumne apna *waqt* wapas jeeta hai.",
+   "dialogue_hi": "अरे यार, ये छोटी बात नहीं, आज तुमने अपना *वक़्त* वापस जीता है।"
+  },
+  {
+   "dialogue": "Isliye yaad rakhna: roz bas das panne, aur saal bhar mein kai *kitaabein*. Shabaash!",
+   "dialogue_hi": "इसलिए याद रखना: रोज़ बस दस पन्ने, और साल भर में कई *किताबें*। शाबाश!"
+  }
+ ],
+ "caption_lang": "hi",
+ "hook_hi": "आज फ़ोन कम चलाया, दस पन्ने पढ़ लिए",
+ "edit": {
+  "hook": "फ़ोन कम, *किताब* ज़्यादा?",
+  "hook_sub": "पूरा सुनना 👇",
+  "steps": [],
+  "cta": ["सीख: रोज़ बस दस पन्ने", "💡"],
+  "cta_sub": "किसे भेजोगे? 💌",
+  "cta_word": "याद",
+  "follow": "Subscribe करो 🔔 रोज़ एक सच्ची बात",
+  "look": "b"
+ }
+}
