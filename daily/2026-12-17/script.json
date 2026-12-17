@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-17",
+ "topic": "33. (seekh test S8, Thu lane Z zindagi, swabhav/fitrat) Das baar maaf kiya, gyarahvi baar bhi wahi: badlo mat, doori tay karo",
+ "hook": "Das baar maaf kiya, gyarahvi baar bhi wahi?",
+ "emotion": "energetic and warm, like a caring best friend, confident, a smile in the voice, stressing the key word",
+ "caption_line": "जिसे तुमने दस बार माफ़ किया, उसने ग्यारहवीं बार भी वही किया?",
+ "shots": [
+  {
+   "dialogue": "Jise tumne das baar maaf kiya, usne gyarahvi baar bhi *wahi* kiya?",
+   "dialogue_hi": "जिसे तुमने दस बार माफ़ किया, उसने ग्यारहवीं बार भी *वही* किया?"
+  },
+  {
+   "dialogue": "Yaar, log baaton se nahi badalte, apni *aadat* se chalte hain.",
+   "dialogue_hi": "यार, लोग बातों से नहीं बदलते, अपनी *आदत* से चलते हैं।"
+  },
+  {
+   "dialogue": "Isliye yaad rakhna: kisi ko badalne mein nahi, apni *doori* tay karne mein taakat lagao.",
+   "dialogue_hi": "इसलिए याद रखना: किसी को बदलने में नहीं, अपनी *दूरी* तय करने में ताक़त लगाओ।"
+  }
+ ],
+ "caption_lang": "hi",
+ "hook_hi": "दस बार माफ़ किया, फिर भी वही?",
+ "edit": {
+  "hook": "दस बार *माफ़* किया, फिर वही?",
+  "hook_sub": "आख़िरी लाइन सुनना 👇",
+  "steps": [],
+  "cta": ["सीख: बदलो मत, दूरी तय करो", "💡"],
+  "cta_sub": "किसे भेजोगे? 💌",
+  "cta_word": "याद",
+  "follow": "Subscribe करो 🔔 रोज़ एक सच्ची बात",
+  "look": "c"
+ }
+}

@@ -1,0 +1,6 @@
+look c
+shot 1: whisper
+shot 2: whisper
+shot 3: whisper
+wrote daily/2026-12-17\hf/index.html (20.55s, 100 tweens)
+edited reel: daily/2026-12-17\reel.mp4 (20.6s); plain build kept as daily/2026-12-17\reel_basic.mp4; review daily/2026-12-17/check/hf_*.jpg
