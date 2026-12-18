@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-18",
+ "topic": "34. (seekh test S15 new, Fri lane R rishtedaar) Mehmaanon ko garam roti, mummy ko thandi: pehli garam roti mummy ko",
+ "hook": "Sabne khaya, par mummy ne?",
+ "emotion": "energetic and warm, like a caring best friend, confident, a smile in the voice, stressing the key word",
+ "caption_line": "घर मेहमानों से भरा था, सबने गरम रोटी खाई, पर मम्मी ने?",
+ "shots": [
+  {
+   "dialogue": "Ghar mehmaanon se bhara tha, sabne garam roti khayi, par *mummy* ne?",
+   "dialogue_hi": "घर मेहमानों से भरा था, सबने गरम रोटी खाई, पर *मम्मी* ने?"
+  },
+  {
+   "dialogue": "Yaar, mummy sabke baad baithi, aur *thandi* roti khakar boli, mujhe aisi hi pasand hai.",
+   "dialogue_hi": "यार, मम्मी सबके बाद बैठीं, और *ठंडी* रोटी खाकर बोलीं, मुझे ऐसी ही पसंद है।"
+  },
+  {
+   "dialogue": "Isliye yaad rakhna: agli baar *pehli* garam roti mummy ko apne haath se dena.",
+   "dialogue_hi": "इसलिए याद रखना: अगली बार *पहली* गरम रोटी मम्मी को अपने हाथ से देना।"
+  }
+ ],
+ "caption_lang": "hi",
+ "hook_hi": "सबने खाया, पर मम्मी ने?",
+ "edit": {
+  "hook": "सबने गरम खाया, पर *मम्मी* ने?",
+  "hook_sub": "किसकी याद आई? 👇",
+  "steps": [],
+  "cta": ["सीख: पहली गरम रोटी मम्मी को", "💡"],
+  "cta_sub": "किसे भेजोगे? 💌",
+  "cta_word": "याद",
+  "follow": "Subscribe करो 🔔 रोज़ एक सच्ची बात",
+  "look": "a"
+ }
+}
