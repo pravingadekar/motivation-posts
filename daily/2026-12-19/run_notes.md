@@ -8,3 +8,4 @@ hook_sub "पूरा सुनना 👇" (17: आख़िरी लाइ�
 QUALITY FIRST B (after making): PASS. 3 clips same host/close-up, all lines spoken as written (whisper check), mean -18..-20 dB; tighten 1.0x, shot 1 tail trimmed by hand (1.4 s dead air); edit 18.7 s; hook on frame 1, सीख card from "याद" to the end (~6 s), captions below face, no overlap, last frame sharp; title matches.
 Flow: dishghule 50 -> 20 credits, 0 retakes (first agent call "Something went wrong", Try again, no credits used).
 prompt-motion.com: blocked by McAfee WebAdvisor in Chrome, not bypassed; usual E1 edit used.
+WATERMARK FIX (this reel only, in hf/index.html; tools/edit_hf.py unchanged): the E1 template dims the Veo watermark (dark bottom gradient) and crops it during the 1.09 punch-ins. Here: #cam origin bottom-right, punch-in 1.04, gradient masked around the watermark, so it stays readable in every sampled frame.
