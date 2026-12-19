@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-19",
+ "topic": "35. (seekh test S16 new, Sat lane M maa-baap) Papa ne teesri baar poocha photo kaise bhejte hain, tum chidh gaye: aaj aaram se sikhao",
+ "hook": "Papa ne teesri baar poocha, chidh gaye?",
+ "emotion": "energetic and warm, like a caring best friend, confident, a smile in the voice, stressing the key word",
+ "caption_line": "पापा ने तीसरी बार पूछा, फ़ोटो कैसे भेजते हैं, और तुम चिढ़ गए?",
+ "shots": [
+  {
+   "dialogue": "Papa ne *teesri* baar poocha, photo kaise bhejte hain, aur tum chidh gaye?",
+   "dialogue_hi": "पापा ने *तीसरी* बार पूछा, फ़ोटो कैसे भेजते हैं, और तुम चिढ़ गए?"
+  },
+  {
+   "dialogue": "Yaar, bachpan mein tumne *sau* baar poocha, ye kya hai, aur Papa har baar muskuraaye.",
+   "dialogue_hi": "यार, बचपन में तुमने *सौ* बार पूछा, ये क्या है, और पापा हर बार मुस्कुराए।"
+  },
+  {
+   "dialogue": "Isliye yaad rakhna: aaj Papa ke paas baitho, aur ek cheez *aaraam* se sikhao.",
+   "dialogue_hi": "इसलिए याद रखना: आज पापा के पास बैठो, और एक चीज़ *आराम* से सिखाओ।"
+  }
+ ],
+ "caption_lang": "hi",
+ "hook_hi": "पापा ने तीसरी बार पूछा, चिढ़ गए?",
+ "edit": {
+  "hook": "पापा ने *तीसरी* बार पूछा, चिढ़ गए?",
+  "hook_sub": "पूरा सुनना 👇",
+  "steps": [],
+  "cta": ["सीख: पापा को आराम से सिखाओ", "💡"],
+  "cta_sub": "किसे भेजोगे? 💌",
+  "cta_word": "याद",
+  "follow": "Subscribe करो 🔔 रोज़ एक सच्ची बात",
+  "look": "b"
+ }
+}
