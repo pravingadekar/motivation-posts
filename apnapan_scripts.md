@@ -136,7 +136,7 @@ comment question for the caption is given as `comment`.
 - caption line: "Pahunch gaye?" — Papa ki poori chitthi bas do shabd ki hoti hai 🤍 · comment: Papa ka sabse common message? 👇
 - YT title (vidIQ 69, beat 54): Papa Ka "Pahunch Gaye?" Asal Mein Kya Kehta Hai 🤍 #shorts
 
-### 11. Raat 2 baje wali baatein — Type kiya, mitaya (humour)
+### 11. Raat 2 baje wali baatein — Type kiya, mitaya (humour) (used 2026-12-20, reshaped to the seekh shape: s2 reason, s3 "इसलिए याद रखना", card सीख: ज़रूरी बात सुबह भेजो)
 - hook: `Type kiya, mitaya, phir type kiya 😅` | hook_hi: `टाइप किया, मिटाया, फिर टाइप किया`
 - s1: Raat do baje ek *message* type kiya, mitaya, phir type kiya, phir mitaya.
   - रात दो बजे एक *मैसेज* टाइप किया, मिटाया, फिर टाइप किया, फिर मिटाया।

@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-20",
+ "topic": "36. (apnapan script 11 in seekh shape, Sun, Raat 2 baje wali baatein) Message type kiya, mitaya: zaroori baat subah bhejo",
+ "hook": "Message type kiya, mitaya, phir type?",
+ "emotion": "energetic and warm, like a caring best friend, confident, a smile in the voice, stressing the key word",
+ "caption_line": "रात दो बजे एक मैसेज टाइप किया, मिटाया, फिर टाइप किया, फिर मिटाया?",
+ "shots": [
+  {
+   "dialogue": "Raat do baje ek *message* type kiya, mitaya, phir type kiya, phir mitaya?",
+   "dialogue_hi": "रात दो बजे एक *मैसेज* टाइप किया, मिटाया, फिर टाइप किया, फिर मिटाया?"
+  },
+  {
+   "dialogue": "Yaar, raat ko dimaag ek hi par bhi *meeting* bitha deta hai, subah wahi baat aasaan lagti hai.",
+   "dialogue_hi": "यार, रात को दिमाग़ एक हाय पर भी *मीटिंग* बिठा देता है, सुबह वही बात आसान लगती है।"
+  },
+  {
+   "dialogue": "Isliye yaad rakhna: zaroori baat *subah* seedha bhej dena, abhi aaraam se so jao.",
+   "dialogue_hi": "इसलिए याद रखना: ज़रूरी बात *सुबह* सीधा भेज देना, अभी आराम से सो जाओ।"
+  }
+ ],
+ "caption_lang": "hi",
+ "hook_hi": "मैसेज टाइप किया, मिटाया, फिर टाइप?",
+ "edit": {
+  "hook": "*मैसेज* लिखा, फिर मिटाया? 😅",
+  "hook_sub": "आख़िरी लाइन सुनना 👇",
+  "steps": [],
+  "cta": ["सीख: ज़रूरी बात सुबह भेजो", "💡"],
+  "cta_sub": "किसे भेजोगे? 💌",
+  "cta_word": "याद",
+  "follow": "Subscribe करो 🔔 रोज़ एक सच्ची बात",
+  "look": "c"
+ }
+}
