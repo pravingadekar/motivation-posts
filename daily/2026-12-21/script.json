@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-21",
+ "topic": "37. (seekh test S17 new, Mon lane O office) Meeting mein idea tumhara, naam kisi aur ka: apni mehnat par chup mat raho",
+ "hook": "Meeting mein idea tumhara, naam kisi aur ka?",
+ "emotion": "energetic and warm, like a caring best friend, confident, a smile in the voice, stressing the key word",
+ "caption_line": "मीटिंग में तुम्हारा आइडिया किसी और ने अपने नाम से बोल दिया, और तुम चुप रहे?",
+ "shots": [
+  {
+   "dialogue": "Meeting mein tumhara *idea* kisi aur ne apne naam se bol diya, aur tum chup rahe?",
+   "dialogue_hi": "मीटिंग में तुम्हारा *आइडिया* किसी और ने अपने नाम से बोल दिया, और तुम चुप रहे?"
+  },
+  {
+   "dialogue": "Yaar, chup rehna sharaafat nahi, ye apni hi *mehnat* ko chhupana hai.",
+   "dialogue_hi": "यार, चुप रहना शराफ़त नहीं, ये अपनी ही *मेहनत* को छुपाना है।"
+  },
+  {
+   "dialogue": "Isliye yaad rakhna: agli baar pyaar se, par *saaf* bolna, ye idea mera tha.",
+   "dialogue_hi": "इसलिए याद रखना: अगली बार प्यार से, पर *साफ़* बोलना, ये आइडिया मेरा था।"
+  }
+ ],
+ "caption_lang": "hi",
+ "hook_hi": "मीटिंग में आइडिया तुम्हारा, नाम किसी और का?",
+ "edit": {
+  "hook": "*आइडिया* तुम्हारा, नाम किसी और का?",
+  "hook_sub": "किसकी याद आई? 👇",
+  "steps": [],
+  "cta": [
+   "सीख: अपनी मेहनत पर चुप मत रहो",
+   "💡"
+  ],
+  "cta_sub": "किसे भेजोगे? 💌",
+  "cta_word": "याद",
+  "follow": "Subscribe करो 🔔 रोज़ एक सच्ची बात",
+  "look": "a"
+ }
+}
