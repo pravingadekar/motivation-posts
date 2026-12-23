@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-23",
+ "topic": "38. (seekh test, Wed apnapan, apnapan script 10 Ghar wali baat reshaped to seekh) Papa ka pahunch gaye?: poochne se pehle khud bata do",
+ "hook": "Papa ka bas ek sawaal: pahunch gaye?",
+ "emotion": "energetic and warm, like a caring best friend, confident, a smile in the voice, stressing the key word",
+ "caption_line": "पापा का मैसेज हमेशा छोटा होता है: पहुँच गए? खाना खाया?",
+ "shots": [
+  {
+   "dialogue": "Papa ka message hamesha *chhota* hota hai, bas itna, pahunch gaye? Khaana khaya?",
+   "dialogue_hi": "पापा का मैसेज हमेशा *छोटा* होता है, बस इतना, पहुँच गए? खाना खाया?"
+  },
+  {
+   "dialogue": "Yaar, wo lambi baat nahi karte, par us chhote *sawaal* mein poori fikr hoti hai.",
+   "dialogue_hi": "यार, वो लंबी बात नहीं करते, पर उस छोटे *सवाल* में पूरी फ़िक्र होती है।"
+  },
+  {
+   "dialogue": "Isliye yaad rakhna: unke poochne se pehle *likho*, pahunch gaya Papa, aap so jao.",
+   "dialogue_hi": "इसलिए याद रखना: उनके पूछने से पहले *लिखो*, पहुँच गया पापा, आप सो जाओ।"
+  }
+ ],
+ "caption_lang": "hi",
+ "hook_hi": "पापा का बस एक सवाल: पहुँच गए?",
+ "edit": {
+  "hook": "पापा का बस एक *सवाल*: पहुँच गए?",
+  "hook_sub": "पूरा सुनना 👇",
+  "steps": [],
+  "cta": ["सीख: पूछने से पहले ख़ुद बता दो", "💡"],
+  "cta_sub": "किसे भेजोगे? 💌",
+  "cta_word": "याद",
+  "follow": "Subscribe करो 🔔 रोज़ एक सच्ची बात",
+  "look": "b"
+ }
+}

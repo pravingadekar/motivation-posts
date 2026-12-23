@@ -124,7 +124,7 @@ comment question for the caption is given as `comment`.
 - caption line: "Kal de dena" — do shabd jo kisi ko saalon yaad rehte hain ☕🤍 · comment: Tum par pehla bharosa kisne kiya? 👇
 - YT title (vidIQ 60, beat 56): Khulle Nahi The, Chai Wale Ne Paise Nahi Liye ☕ Phir Ek Saal Baad... #shorts
 
-### 10. Ghar wali baat — Papa ka "pahunch gaye?"
+### 10. Ghar wali baat — Papa ka "pahunch gaye?" (used 2026-12-23, reshaped to the seekh shape: s3 "इसलिए याद रखना", card सीख: पूछने से पहले ख़ुद बता दो)
 - hook: `Papa ka bas ek sawaal: pahunch gaye?` | hook_hi: `पापा का बस एक सवाल: पहुँच गए?`
 - s1: Papa ka message hamesha *chhota* hota hai, bas itna, pahunch gaye? Khaana khaya?
   - पापा का मैसेज हमेशा *छोटा* होता है, बस इतना, पहुँच गए? खाना खाया?
