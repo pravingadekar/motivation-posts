@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-24",
+ "topic": "39. (seekh test S18 new, Thu lane P paisa) Dosti ka bill dikhawe mein bhar diya, phir balance dekha: hanskar aadha-aadha bolo",
+ "hook": "Bill bhar diya, phir balance dekha?",
+ "emotion": "energetic and warm, like a caring best friend, confident, a smile in the voice, stressing the key word",
+ "caption_line": "रेस्टोरेंट में बिल हँसकर भर दिया, और रास्ते भर बैलेंस देखते रहे?",
+ "shots": [
+  {
+   "dialogue": "Restaurant mein bill aaya, tumne hanskar bhar diya, aur raaste bhar *balance* dekhte rahe?",
+   "dialogue_hi": "रेस्टोरेंट में बिल आया, तुमने हँसकर भर दिया, और रास्ते भर *बैलेंस* देखते रहे?"
+  },
+  {
+   "dialogue": "Yaar, jo sachcha dost hai, use tumhari jeb nahi, tumhara *saath* chahiye.",
+   "dialogue_hi": "यार, जो सच्चा दोस्त है, उसे तुम्हारी जेब नहीं, तुम्हारा *साथ* चाहिए।"
+  },
+  {
+   "dialogue": "Isliye yaad rakhna: agli baar hanskar bolo, chalo yaar, bill *aadha-aadha* karte hain.",
+   "dialogue_hi": "इसलिए याद रखना: अगली बार हँसकर बोलो, चलो यार, बिल *आधा-आधा* करते हैं।"
+  }
+ ],
+ "caption_lang": "hi",
+ "hook_hi": "बिल भर दिया, फिर बैलेंस देखा?",
+ "edit": {
+  "hook": "बिल भर दिया, फिर *बैलेंस* देखा?",
+  "hook_sub": "आख़िरी लाइन सुनना 👇",
+  "steps": [],
+  "cta": ["सीख: दिखावा नहीं, आधा-आधा", "💡"],
+  "cta_sub": "किसे भेजोगे? 💌",
+  "cta_word": "याद",
+  "follow": "Subscribe करो 🔔 रोज़ एक सच्ची बात",
+  "look": "c"
+ }
+}
