@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-25",
+ "topic": "40. (seekh test S19 new, Fri lane R rishtedaar) Nani ne poocha kab aaoge, humne kaha agle mahine: aane ki pakki taareekh batao",
+ "hook": "Nani ne poocha, kab aaoge?",
+ "emotion": "energetic and warm, like a caring best friend, confident, a smile in the voice, stressing the key word",
+ "caption_line": "नानी ने फ़ोन पर पूछा, बेटा कब आओगे, और तुमने फिर कहा, अगले महीने?",
+ "shots": [
+  {
+   "dialogue": "Nani ne phone par poochha, beta kab aaoge, aur tumne phir kaha, *agle* mahine?",
+   "dialogue_hi": "नानी ने फ़ोन पर पूछा, बेटा कब आओगे, और तुमने फिर कहा, *अगले* महीने?"
+  },
+  {
+   "dialogue": "Yaar, Nani har mahine tumhara *bistar* lagati hain, ki shayad is baar tum aa jao.",
+   "dialogue_hi": "यार, नानी हर महीने तुम्हारा *बिस्तर* लगाती हैं, कि शायद इस बार तुम आ जाओ।"
+  },
+  {
+   "dialogue": "Isliye yaad rakhna: aaj Nani ko phone karo, aur aane ki *pakki* taareekh bata do.",
+   "dialogue_hi": "इसलिए याद रखना: आज नानी को फ़ोन करो, और आने की *पक्की* तारीख़ बता दो।"
+  }
+ ],
+ "caption_lang": "hi",
+ "hook_hi": "नानी ने पूछा, कब आओगे?",
+ "edit": {
+  "hook": "नानी ने पूछा, *कब* आओगे?",
+  "hook_sub": "सच लगे तो भेजो 💌",
+  "steps": [],
+  "cta": ["सीख: आने की पक्की तारीख़ बताओ", "💡"],
+  "cta_sub": "किसे भेजोगे? 💌",
+  "cta_word": "याद",
+  "follow": "Subscribe करो 🔔 रोज़ एक सच्ची बात",
+  "look": "a"
+ }
+}
