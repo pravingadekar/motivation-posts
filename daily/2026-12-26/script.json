@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-26",
+ "topic": "41. (seekh test S20 new, Sat lane M maa-baap) Phone mein hazaar photo, par Mummy ke saath aakhri kab ki: aaj ek selfie lo",
+ "hook": "Mummy ke saath aakhri photo kab ki?",
+ "emotion": "energetic and warm, like a caring best friend, confident, a smile in the voice, stressing the key word",
+ "caption_line": "फ़ोन में हज़ार फ़ोटो हैं, पर मम्मी के साथ आख़िरी फ़ोटो कब की है?",
+ "shots": [
+  {
+   "dialogue": "Phone mein hazaar photo hain, par Mummy ke saath *aakhri* photo kab ki hai?",
+   "dialogue_hi": "फ़ोन में हज़ार फ़ोटो हैं, पर मम्मी के साथ *आख़िरी* फ़ोटो कब की है?"
+  },
+  {
+   "dialogue": "Yaar, ghar ki har photo mein Mummy *gaayab* hain, kyunki photo wahi kheench rahi thin.",
+   "dialogue_hi": "यार, घर की हर फ़ोटो में मम्मी *ग़ायब* हैं, क्योंकि फ़ोटो वही खींच रही थीं।"
+  },
+  {
+   "dialogue": "Isliye yaad rakhna: aaj Mummy ke paas baitho, aur ek *selfie* saath mein lo.",
+   "dialogue_hi": "इसलिए याद रखना: आज मम्मी के पास बैठो, और एक *सेल्फ़ी* साथ में लो।"
+  }
+ ],
+ "caption_lang": "hi",
+ "hook_hi": "मम्मी के साथ आख़िरी फ़ोटो कब की?",
+ "edit": {
+  "hook": "मम्मी के साथ *आख़िरी* फ़ोटो कब की?",
+  "hook_sub": "किसकी याद आई? 👇",
+  "steps": [],
+  "cta": ["सीख: आज मम्मी के साथ एक सेल्फ़ी", "💡"],
+  "cta_sub": "किसे भेजोगे? 💌",
+  "cta_word": "याद",
+  "follow": "Subscribe करो 🔔 रोज़ एक सच्ची बात",
+  "look": "b"
+ }
+}
