@@ -1,0 +1,33 @@
+{
+ "date": "2027-01-01",
+ "topic": "42. (seekh test S21 new, Fri lane R rishtedaar) Happy New Year sabko bheja, par naaraz bhai ka naam dekhkar ruk gaye: pehla message tum karo",
+ "hook": "Sabko wish kiya, bhai ko nahi?",
+ "emotion": "energetic and warm, like a caring best friend, confident, a smile in the voice, stressing the key word",
+ "caption_line": "सबको हैप्पी न्यू ईयर भेज दिया, पर भाई का नाम देखकर रुक गए?",
+ "shots": [
+  {
+   "dialogue": "Sabko Happy New Year bhej diya, par *bhai* ka naam dekhkar ruk gaye?",
+   "dialogue_hi": "सबको हैप्पी न्यू ईयर भेज दिया, पर *भाई* का नाम देखकर रुक गए?"
+  },
+  {
+   "dialogue": "Yaar, jhagda to chhota sa tha, lamba to ye *intezaar* hua ki pehle kaun bolega.",
+   "dialogue_hi": "यार, झगड़ा तो छोटा सा था, लंबा तो ये *इंतज़ार* हुआ कि पहले कौन बोलेगा।"
+  },
+  {
+   "dialogue": "Isliye yaad rakhna: aaj *pehla* message tum karo, bas itna likho, bhai, kaisa hai?",
+   "dialogue_hi": "इसलिए याद रखना: आज *पहला* मैसेज तुम करो, बस इतना लिखो, भाई, कैसा है?"
+  }
+ ],
+ "caption_lang": "hi",
+ "hook_hi": "सबको Wish किया, भाई को नहीं?",
+ "edit": {
+  "hook": "सबको Wish किया, *भाई* को नहीं?",
+  "hook_sub": "आख़िरी लाइन सुनना 👇",
+  "steps": [],
+  "cta": ["सीख: आज पहला मैसेज तुम करो", "💡"],
+  "cta_sub": "किसे भेजोगे? 💌",
+  "cta_word": "याद",
+  "follow": "Subscribe करो 🔔 रोज़ एक सच्ची बात",
+  "look": "c"
+ }
+}
