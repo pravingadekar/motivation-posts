@@ -1,0 +1,5 @@
+2027-01-02 21:30 IST | YouTube video + Facebook POST (720p, 15:00) | Metricool post 499612153 | thumbnail custom (plum + bubbles, thumb right)
+2027-01-07 13:00 IST | promo Short 1 "Tum hamesha ki jagah ye bolo" (23 s, segs 13-16) | FB reel + IG reel 499612186 | YT short 499612209
+2027-01-09 13:00 IST | promo Short 2 "Maa ka taana asal mein kya kehta hai?" (22 s, segs 63-66) | FB reel + IG reel 499612254 | YT short 499612284
+2027-01-12 13:00 IST | promo Short 3 "Bachcha bole school nahi jaana" (49 s, segs 83-90) | FB reel + IG reel 499612324 | YT short 499612342
+Scheduled 2 Jan 2027 after Pravin's yes (he chose 21:30 the same night). Media from commit ec50466 (raw GitHub URLs).

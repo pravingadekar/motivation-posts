@@ -1,4 +1,4 @@
-# Book Summary #8: upload details (DRAFT, post/schedule NAHI hua; Pravin ki haan baaki)
+# Book Summary #8: upload details (SCHEDULED 2 Jan 2027, see posted.txt)
 
 ## Long video: YouTube (video) + Facebook (POST)
 **Title:**

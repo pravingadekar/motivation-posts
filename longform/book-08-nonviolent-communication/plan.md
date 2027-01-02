@@ -3,10 +3,10 @@
 Book: **Nonviolent Communication: A Language of Life**, Marshall B. Rosenberg. Chuna Pravin ne 2 Jan 2027 ko
 (options the: NVC, Skill With People, The Art of Letting Go, Rewire Your Anxious Brain).
 
-**Status 2 Jan 2027: script OK (Pravin), voice + video (15:00) + thumbnail + 3 Shorts ban gaye. Upload/schedule NAHI hua; Pravin ki final haan baaki.**
+**Status 2 Jan 2027: script OK (Pravin), voice + video (15:00) + thumbnail + 3 Shorts ban gaye. Scheduled, dekho posted.txt.**
 
 Animated panels: `panels.json` + `tools/book_panels.py` (build ke baad: `part 0 3`, `part 1 3`, `part 2 3` saath-saath, phir `join`). video_base.mp4 = panels ke bina.
-Date ka prastaav: long 5 Jan 20:00 (YT + FB); Shorts 7, 9, 12 Jan 13:00 (YT + FB + IG).
+Dates: long 2 Jan 21:30 (YT + FB); Shorts 7, 9, 12 Jan 13:00 (YT + FB + IG).
 
 ## Kyun ye book
 - vidIQ, 2 Jan 2027: "communication book summary in hindi" ~25,700 search/mahina, +106%. 2.5K subs wale channel par NVC ka video 23.6K views.

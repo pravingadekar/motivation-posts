@@ -60,7 +60,7 @@ Problem: books #2-#5 all used the same drawn cover (yellow gradient + sun-mounta
   Book #6 samples: `longform/book-06-essentialism/check/options_abc.jpg` (A teal+path, B midnight+target, C crimson+path).
   **Pravin chose A for book #6** (teal + path, band cover, thumb right; in its script.json). So books #7 and #8 must
   not both use teal, path or thumb right again.
-- Book queue: #1-#7 done (#5 Atomic Habits scheduled 28 Dec; #6 Essentialism posted 8 Dec; #7 Ikigai scheduled 18 Dec, coral + waves + bottom + thumb left). Next = #8, pick with Pravin; give it a new palette + art (not teal, coral, path or waves).
+- Book queue: #1-#7 done (#5 Atomic Habits scheduled 28 Dec; #6 Essentialism posted 8 Dec; #7 Ikigai scheduled 18 Dec, coral + waves + bottom + thumb left). #8 Nonviolent Communication 2 Jan 2027, plum + bubbles + classic + thumb right, with animated chat panels (`tools/book_panels.py`, panels.json). Next = #9, pick with Pravin; new palette + art (not coral, plum, waves or bubbles).
 
 ## Policy check (YT guard, done 1 Dec 2026)
 | Policy point | How we meet it |
