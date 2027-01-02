@@ -13,7 +13,7 @@ DIR/script.json:
    "segments": [{"text": "देवनागरी लाइन, *ख़ास* शब्द सितारों में"}, ...]}
   Optional DIR/cover.jpg (the real cover); without it a cover is drawn from book_en / author_en / tagline_en.
   Per-book look (rule 6 Dec 2026, every book different): "cover_theme": {"palette": teal|midnight|coral|forest|plum|crimson|gold,
-   "art": hills|path|waves|steps|target, "layout": classic|band|bottom, "thumb": right|left|classic}. Thumb lines: big outlined
+   "art": hills|path|waves|steps|target|bubbles, "layout": classic|band|bottom, "thumb": right|left|classic}. Thumb lines: big outlined
    hook, white line, last line in a coloured patti. With cover_theme the drawn cover is used even if cover.jpg exists.
    No cover_theme = the old yellow look of books #2-#5.
 Hindi is shaped by Chrome (Playwright with the installed Chrome), since Pillow here has no libraqm.
@@ -153,7 +153,7 @@ PALETTES = {
                     a1=("#ffe2dc", "#ff7a66", "#e6372a"), a2="#8a1f17", a3="#5e140f", a4="#3a0c09", a5="#1a0605",
                     fig="#000000", glow=(1.0, 0.18, 0.12), hl="#ff4a3d", mid="#ffffff", box="#ffffff", box_ink="#b3160d"),
 }
-ARTS = ("hills", "path", "waves", "steps", "target")
+ARTS = ("hills", "path", "waves", "steps", "target", "bubbles")
 LAYOUTS = ("classic", "band", "bottom")
 THUMBS = ("classic", "right", "left")
 
@@ -214,6 +214,14 @@ def art_svg(t, fit="xMidYMax slice"):
         body = (f'<circle cx="400" cy="120" r="120" fill="url(#sun)"/>{blocks}'
                 f'<path d="M30 360 L120 360 L120 315 L210 315 L210 270 L300 270 L300 225 L390 225 L390 180 L482 180" '
                 f'stroke="{l2}" stroke-width="3" fill="none" opacity=".8"/>' + walker.format(x=255, y=270, k=1.1))
+    elif t["art"] == "bubbles":    # talking: a sharp bubble and a soft one meet, a heart where they overlap
+        body = (f'<circle cx="255" cy="170" r="200" fill="url(#sun)" opacity=".55"/>'
+                f'<path d="M62 60 H262 Q290 60 290 88 V178 Q290 206 262 206 H142 L96 252 L104 206 H62 Q34 206 34 178 V88 Q34 60 62 60Z" fill="{a2}"/>'
+                f'<path d="M238 128 H438 Q466 128 466 156 V246 Q466 274 438 274 H396 L404 320 L358 274 H238 Q210 274 210 246 V156 Q210 128 238 128Z" fill="{l2}" opacity=".94"/>'
+                f'<path d="M74 104 H180 M74 134 H196 M74 164 H150" stroke="{l1}" stroke-width="9" stroke-linecap="round" opacity=".75"/>'
+                f'<path d="M338 240 C292 210 296 168 322 168 Q334 168 338 182 Q342 168 354 168 C380 168 384 210 338 240Z" fill="{a4}"/>'
+                f'<path d="M0 420 L0 382 Q250 356 500 382 L500 420Z" fill="{a5}"/>'
+                + person.format(x=92, y=380, k=1.25) + person.format(x=408, y=380, k=1.25))
     else:                          # target: rings with one arrow in the centre
         rings = "".join(f'<circle cx="250" cy="210" r="{r}" fill="{c}"/>'
                         for r, c in ((165, a4), (128, a3), (92, a2), (56, l2), (22, a5)))

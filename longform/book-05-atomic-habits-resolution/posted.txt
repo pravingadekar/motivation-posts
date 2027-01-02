@@ -2,3 +2,7 @@
 2026-12-29 10:00 IST | Short A "Resolution 3 din mein kyun toot jata hai? 2 minute rule" (36.3 s) | FB reel + IG reel (Metricool 455112153) + YT short (Metricool 455112186)
 2026-12-30 10:00 IST | Short B "Ek din chhoota to sab chhod diya? never miss twice + 1%" (42.3 s) | FB reel + IG reel (Metricool 455112234) + YT short (Metricool 455112264)
 Note: voice = Sarvam anand_hi_documentary, bulbul:v4-flash, pace 1.1 (v2 files, 5 Dec; first edge-tts versions replaced). Footage Pexels, music Pixabay.
+
+2026-12-29 + 12-30 YT shorts (455112186, 455112264) FAILED: YouTube 'Video Uploads' quota exceeded; FB/IG published.
+2027-01-03 10:00 IST | Short A re-scheduled, YT only | Metricool 499522059 (user OK 2 Jan)
+2027-01-04 10:00 IST | Short B re-scheduled, YT only | Metricool 499522092 (user OK 2 Jan)

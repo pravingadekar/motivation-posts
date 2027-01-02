@@ -58,8 +58,10 @@ def main(d, name, first, last, hook, cta):
         p.close()
     mp4 = os.path.join(out, f"{name}.mp4")
     # cover: x 200..800, y 120..920 of the 1920x1080 frame; captions box: x 960..1900, y 250..790; wave: x 1320..1760, y 915..1035
+    # a book with animated panels (book_panels.py) needs the whole 680x860 panel, not only the cover
+    left = "crop=680:860:130:95,scale=538:680" if os.path.exists(os.path.join(d, "panels.json")) else "crop=600:800:200:120,scale=510:680"
     fc = ("[0:v]split=3[v1][v2][v3];"
-          "[v1]crop=600:800:200:120,scale=510:680,colorlevels=rimin=0.1:gimin=0.1:bimin=0.1[cov];"
+          f"[v1]{left},colorlevels=rimin=0.1:gimin=0.1:bimin=0.1[cov];"
           "[v2]crop=940:540:960:250,scale=1040:598,colorlevels=rimin=0.3:gimin=0.3:bimin=0.3[cap];"
           "[v3]crop=440:120:1320:915,colorlevels=rimin=0.3:gimin=0.3:bimin=0.3[wav];"
           f"color=c=0x060606:s={W}x{H}:r=30[bg];"
