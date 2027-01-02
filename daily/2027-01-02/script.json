@@ -1,0 +1,33 @@
+{
+ "date": "2027-01-02",
+ "topic": "43. (seekh test S22 new, Sat lane M maa-baap) Tumhari nayi jacket aa gayi, Papa wahi purana sweater pehne hain: poochho mat, naya pehna do",
+ "hook": "Papa ka wahi purana sweater?",
+ "emotion": "energetic and warm, like a caring best friend, confident, a smile in the voice, stressing the key word",
+ "caption_line": "तुम्हारी नई जैकेट आ गई, पर पापा आज भी वही पुराना स्वेटर पहने हैं?",
+ "shots": [
+  {
+   "dialogue": "Tumhari nayi jacket aa gayi, par Papa aaj bhi wahi *purana* sweater pehne hain?",
+   "dialogue_hi": "तुम्हारी नई जैकेट आ गई, पर पापा आज भी वही *पुराना* स्वेटर पहने हैं?"
+  },
+  {
+   "dialogue": "Yaar, poochho to kehte hain, abhi to *achha* hai, aur paise tumhare liye bacha lete hain.",
+   "dialogue_hi": "यार, पूछो तो कहते हैं, अभी तो *अच्छा* है, और पैसे तुम्हारे लिए बचा लेते हैं।"
+  },
+  {
+   "dialogue": "Isliye yaad rakhna: is baar *poochhna* mat, bas ek naya sweater Papa ko pehna do.",
+   "dialogue_hi": "इसलिए याद रखना: इस बार *पूछना* मत, बस एक नया स्वेटर पापा को पहना दो।"
+  }
+ ],
+ "caption_lang": "hi",
+ "hook_hi": "पापा का वही पुराना स्वेटर?",
+ "edit": {
+  "hook": "पापा का वही *पुराना* स्वेटर?",
+  "hook_sub": "पूरा सुनना 👇",
+  "steps": [],
+  "cta": ["सीख: पूछो मत, पापा को पहना दो", "💡"],
+  "cta_sub": "किसे भेजोगे? 💌",
+  "cta_word": "याद",
+  "follow": "Subscribe करो 🔔 रोज़ एक सच्ची बात",
+  "look": "a"
+ }
+}
